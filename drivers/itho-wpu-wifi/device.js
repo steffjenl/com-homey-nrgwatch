@@ -42,66 +42,8 @@ module.exports = class IthoWpuWifi extends Homey.Device {
     this._triggerFirmwareUpdateAvailable = this.homey.flow.getDeviceTriggerCard('wpu_firmware_update_available');
     this._triggerManualOperationChanged = this.homey.flow.getDeviceTriggerCard('wpu_manual_operation_changed');
 
-    // Flow card conditions read the last polled status
-    for (const [cardId, capability] of [
-      ['wpu_compressor_running', 'status_boolean.compressor'],
-      ['wpu_tariff_low', 'status_boolean.tariff_low'],
-      ['wpu_manual_operation_active', 'status_boolean.manual_operation'],
-    ]) {
-      this.homey.flow.getConditionCard(cardId)
-        .registerRunListener(() => this.getCapabilityValue(capability) === true);
-    }
-
     // Rate-of-change trigger: run listener filters based on the configured minimum rate arg
     this._triggerTemperatureChangedRapidly.registerRunListener((args, state) => Math.abs(state.rate) >= args.rate);
-
-    // Register flow card action
-    this.homey.flow.getActionCard('wpu_set_outside_temp')
-      .registerRunListener(async (args) => {
-        await this.api.setOutsideTemp(args.temperature);
-        await this._updateLastCommandSource();
-        return true;
-      });
-
-    this.homey.flow.getActionCard('wpu_set_boost_mode')
-      .registerRunListener(async (args) => {
-        await this._setBoostMode(this._argId(args.mode) === 'on');
-        return true;
-      });
-
-    this.homey.flow.getActionCard('wpu_boost_for_duration')
-      .registerRunListener(async (args) => {
-        await this._boostForDuration(Number(args.duration));
-        return true;
-      });
-
-    // Experimental manual controls: [action card id, control key, value mapper]
-    const manualControls = [
-      ['wpu_set_source_pump_speed', 'source_pump_speed', (args) => args.speed],
-      ['wpu_set_max_modulation', 'max_modulation', (args) => args.level],
-      ['wpu_set_electric_element', 'electric_element', (args) => (this._argId(args.mode) === 'on' ? 1 : 0)],
-      ['wpu_set_ch_release', 'ch_release', (args) => (this._argId(args.mode) === 'on' ? 1 : 0)],
-      ['wpu_set_cooling_release', 'cooling_release', (args) => (this._argId(args.mode) === 'on' ? 1 : 0)],
-      ['wpu_set_tap_water_mode', 'tap_water_mode', (args) => Number(this._argId(args.mode))],
-      ['wpu_reset_faults', 'reset_faults', () => 1],
-    ];
-    for (const [cardId, control, toValue] of manualControls) {
-      this.homey.flow.getActionCard(cardId)
-        .registerRunListener(async (args) => {
-          await this._manualControl(control, toValue(args));
-          return true;
-        });
-    }
-
-    this.homey.flow.getActionCard('wpu_set_setting')
-      .registerRunListener(async (args) => {
-        if (!this.settings.useApiV2) {
-          throw new Error(this.homey.__('errors.api_v2_required'));
-        }
-        await this.api.setWpuSetting(this._argId(args.setting), args.value);
-        await this._updateLastCommandSource();
-        return true;
-      });
 
     this.registerCapabilityListener('button.boost', async () => {
       const seconds = Number(this.settings.boostDuration) || 0;
@@ -209,6 +151,28 @@ module.exports = class IthoWpuWifi extends Homey.Device {
       throw new Error(this.homey.__('errors.api_v2_required'));
     }
     await this.api.setManualControl(control, value);
+    await this._updateLastCommandSource();
+  }
+
+  /**
+   * Flow action: set the outside temperature.
+   * @param {number} temperature
+   */
+  async flowSetOutsideTemp(temperature) {
+    await this.api.setOutsideTemp(temperature);
+    await this._updateLastCommandSource();
+  }
+
+  /**
+   * Flow action: write a WPU setting.
+   * @param {string|{id: string}} setting
+   * @param {number} value
+   */
+  async flowSetWpuSetting(setting, value) {
+    if (!this.settings.useApiV2) {
+      throw new Error(this.homey.__('errors.api_v2_required'));
+    }
+    await this.api.setWpuSetting(this._argId(setting), value);
     await this._updateLastCommandSource();
   }
 

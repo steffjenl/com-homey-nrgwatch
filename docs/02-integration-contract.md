@@ -325,6 +325,12 @@ GET /api.html?get=ithostatus[&username=<u>&password=<p>]
 
 ---
 
+### Timer with duration (firmware 3.4.0+)
+
+`{ "command": "timer", "duration": <1-255> }` on `POST /api/v2/command`, `/api/v2/vremote` or `/api/v2/rfremote/command` (the last two with `index`). The app checks `installed_version` first: firmware 3.3.x answers success for an unknown virtual remote command and does nothing. Direct commands need PWM2I2C; some RF remote types refuse timer minutes.
+
+---
+
 ### WPU manual control (4030)
 
 `POST /api/v2/wpu/manual_control` with `{ index, datatype, value, checked }`. Indexes are fixed, from the module wiki page "Itho WPU Heat pump support":

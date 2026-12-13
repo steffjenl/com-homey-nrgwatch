@@ -19,6 +19,8 @@
   },
   "errors": {
     "device_unreachable": "Apparaat is niet bereikbaar. Controleer het IP-adres en de netwerkverbinding.",
-    "api_v2_required": "Boostmodus vereist REST API v2 (firmware 3.0.0 of nieuwer)."
+    "api_v2_required": "Boostmodus vereist REST API v2 (firmware 3.0.0 of nieuwer).",
+    "timer_firmware": "De timer vereist firmware 3.4.0 of nieuwer op de module.",
+    "timer_api_v2": "De timer vereist REST API v2."
   }
 }

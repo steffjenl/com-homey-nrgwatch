@@ -26,7 +26,34 @@ module.exports = class IthoWTWWifiDriver extends Homey.Driver {
     this.devices = [];
     this.results = [];
     this.webClient = new WebClient();
+    this._registerFlowCards();
     this.log('IthoWTWWifiDriver has been initialized');
+  }
+
+  /**
+   * Registers the flow actions once per driver. A flow card is shared by all
+   * devices, so every listener works on args.device, never on one instance.
+   * @private
+   */
+  _registerFlowCards() {
+    this.homey.flow.getActionCard('wtw_set_fan_mode')
+      .registerRunListener(async (args) => {
+        await args.device.flowSetFanMode(args.mode.id || args.mode);
+        return true;
+      })
+      .registerArgumentAutocompleteListener('mode', async (query, args) => args.device.getFanModeSuggestions(query));
+
+    this.homey.flow.getActionCard('wtw_set_fan_speed')
+      .registerRunListener(async (args) => {
+        await args.device.flowSetFanSpeed(args.speed);
+        return true;
+      });
+
+    this.homey.flow.getActionCard('wtw_start_timer')
+      .registerRunListener(async (args) => {
+        await args.device.flowStartTimer(args.duration);
+        return true;
+      });
   }
 
   async onPair(session) {

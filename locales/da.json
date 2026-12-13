@@ -19,6 +19,8 @@
   },
   "errors": {
     "device_unreachable": "Enheden er ikke tilgængelig. Kontroller IP-adressen og netværksforbindelsen.",
-    "api_v2_required": "Boost-tilstand kræver REST API v2 (firmware 3.0.0 eller nyere)."
+    "api_v2_required": "Boost-tilstand kræver REST API v2 (firmware 3.0.0 eller nyere).",
+    "timer_firmware": "Timeren kræver firmware 3.4.0 eller nyere på modulet.",
+    "timer_api_v2": "Timeren kræver REST API v2."
   }
 }

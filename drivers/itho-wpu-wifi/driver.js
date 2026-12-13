@@ -12,7 +12,51 @@ module.exports = class IthoWpuWifiDriver extends Homey.Driver {
     this.devices = [];
     this.results = [];
     this.webClient = new WebClient();
+    this._registerFlowCards();
     this.log('IthoWpuWifiDriver has been initialized');
+  }
+
+  /**
+   * Registers the flow cards once per driver. A flow card is shared by all
+   * devices, so every listener works on args.device, never on one instance.
+   * @private
+   */
+  _registerFlowCards() {
+    // Conditions read the last polled status
+    for (const [cardId, capability] of [
+      ['wpu_compressor_running', 'status_boolean.compressor'],
+      ['wpu_tariff_low', 'status_boolean.tariff_low'],
+      ['wpu_manual_operation_active', 'status_boolean.manual_operation'],
+    ]) {
+      this.homey.flow.getConditionCard(cardId)
+        .registerRunListener(async (args) => args.device.getCapabilityValue(capability) === true);
+    }
+
+    const action = (cardId, run) => this.homey.flow.getActionCard(cardId)
+      .registerRunListener(async (args) => {
+        await run(args.device, args);
+        return true;
+      });
+    const argId = (arg) => arg?.id ?? arg;
+    const onOff = (arg) => (argId(arg) === 'on' ? 1 : 0);
+
+    action('wpu_set_outside_temp', (device, args) => device.flowSetOutsideTemp(args.temperature));
+    action('wpu_set_boost_mode', (device, args) => device._setBoostMode(argId(args.mode) === 'on'));
+    action('wpu_boost_for_duration', (device, args) => device._boostForDuration(Number(args.duration)));
+    action('wpu_set_setting', (device, args) => device.flowSetWpuSetting(args.setting, args.value));
+
+    // Experimental manual controls: [action card id, control key, value mapper]
+    for (const [cardId, control, toValue] of [
+      ['wpu_set_source_pump_speed', 'source_pump_speed', (args) => args.speed],
+      ['wpu_set_max_modulation', 'max_modulation', (args) => args.level],
+      ['wpu_set_electric_element', 'electric_element', (args) => onOff(args.mode)],
+      ['wpu_set_ch_release', 'ch_release', (args) => onOff(args.mode)],
+      ['wpu_set_cooling_release', 'cooling_release', (args) => onOff(args.mode)],
+      ['wpu_set_tap_water_mode', 'tap_water_mode', (args) => Number(argId(args.mode))],
+      ['wpu_reset_faults', 'reset_faults', () => 1],
+    ]) {
+      action(cardId, (device, args) => device._manualControl(control, toValue(args)));
+    }
   }
 
   async onPair(session) {

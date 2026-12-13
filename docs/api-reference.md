@@ -133,6 +133,14 @@ Uses `webclient._virtualRemoteIndex` for the index. Called explicitly when direc
 
 ---
 
+#### `async setTimer(minutes, useRFRemote = false)` → `Promise<boolean>`
+
+Starts the timer for 1–255 whole minutes: `{ command: 'timer', duration }` over the device's control path (virtual remote, RF remote or direct). Requires REST API v2 and module firmware 3.4.0, read from `GET /api/v2/ota` on every call.
+
+**Throws**: `Error` for an invalid value or a module refusal; `error.code` `TIMER_API_V2` or `TIMER_FIRMWARE` when unsupported.
+
+---
+
 #### `async getSpeedInfo()` → `Promise<Object>`
 
 `GET /api/v2/speed` — **REST API v2 only** (throws when `useApiV2` is disabled).

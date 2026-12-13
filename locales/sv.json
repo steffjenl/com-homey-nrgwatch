@@ -19,6 +19,8 @@
   },
   "errors": {
     "device_unreachable": "Enheten är inte nåbar. Kontrollera IP-adressen och nätverksanslutningen.",
-    "api_v2_required": "Boostläge kräver REST API v2 (firmware 3.0.0 eller senare)."
+    "api_v2_required": "Boostläge kräver REST API v2 (firmware 3.0.0 eller senare).",
+    "timer_firmware": "Timern kräver firmware 3.4.0 eller senare på modulen.",
+    "timer_api_v2": "Timern kräver REST API v2."
   }
 }
