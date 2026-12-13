@@ -13,8 +13,8 @@
 
 ## Requirement Completeness
 
-- [ ] No [NEEDS CLARIFICATION] markers remain
-- [ ] Requirements are testable and unambiguous
+- [x] No [NEEDS CLARIFICATION] markers remain
+- [x] Requirements are testable and unambiguous
 - [x] Success criteria are measurable
 - [x] Success criteria are technology-agnostic (no implementation details)
 - [x] All acceptance scenarios are defined
@@ -32,4 +32,4 @@
 ## Notes
 
 - Endpoint names appear only under Assumptions, as a reference for planning.
-- Open: meaning of the E1, E2 and E3 registers (ask the module maker).
+- Still open: meaning of the E1, E2 and E3 registers (ask the module maker). The firmware sources do not settle it, so FR-006 does not depend on it.

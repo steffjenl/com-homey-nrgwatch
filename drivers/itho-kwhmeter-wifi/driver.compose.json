@@ -1,0 +1,110 @@
+{
+  "name": {
+    "en": "NRG.Watch RF kWh Meter",
+    "nl": "NRG.Watch RF-kWh-meter",
+    "da": "NRG.Watch RF-kWh-måler",
+    "de": "NRG.Watch RF-kWh-Zähler",
+    "es": "NRG.Watch contador de kWh RF",
+    "fr": "NRG.Watch compteur kWh RF",
+    "it": "NRG.Watch contatore kWh RF",
+    "ko": "NRG.Watch RF kWh 계량기",
+    "no": "NRG.Watch RF-kWh-måler",
+    "pl": "NRG.Watch licznik kWh RF",
+    "ru": "NRG.Watch RF-счётчик кВт⋅ч",
+    "sv": "NRG.Watch RF-kWh-mätare"
+  },
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "lan"
+  ],
+  "class": "sensor",
+  "capabilities": [
+    "meter_power.e1",
+    "meter_power.e2",
+    "meter_power.e3"
+  ],
+  "capabilitiesOptions": {
+    "meter_power.e1": {
+      "title": {
+        "en": "Register 1",
+        "nl": "Register 1",
+        "da": "Register 1",
+        "de": "Register 1",
+        "es": "Registro 1",
+        "fr": "Registre 1",
+        "it": "Registro 1",
+        "ko": "레지스터 1",
+        "no": "Register 1",
+        "pl": "Rejestr 1",
+        "ru": "Регистр 1",
+        "sv": "Register 1"
+      }
+    },
+    "meter_power.e2": {
+      "title": {
+        "en": "Register 2",
+        "nl": "Register 2",
+        "da": "Register 2",
+        "de": "Register 2",
+        "es": "Registro 2",
+        "fr": "Registre 2",
+        "it": "Registro 2",
+        "ko": "레지스터 2",
+        "no": "Register 2",
+        "pl": "Rejestr 2",
+        "ru": "Регистр 2",
+        "sv": "Register 2"
+      }
+    },
+    "meter_power.e3": {
+      "title": {
+        "en": "Register 3",
+        "nl": "Register 3",
+        "da": "Register 3",
+        "de": "Register 3",
+        "es": "Registro 3",
+        "fr": "Registre 3",
+        "it": "Registro 3",
+        "ko": "레지스터 3",
+        "no": "Register 3",
+        "pl": "Rejestr 3",
+        "ru": "Регистр 3",
+        "sv": "Register 3"
+      }
+    }
+  },
+  "pair": [
+    {
+      "id": "loading",
+      "template": "loading"
+    },
+    {
+      "id": "set_ip"
+    },
+    {
+      "id": "set_settings"
+    },
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    },
+    {
+      "id": "done",
+      "template": "done"
+    }
+  ],
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png",
+    "xlarge": "{{driverAssetsPath}}/images/xlarge.png"
+  }
+}

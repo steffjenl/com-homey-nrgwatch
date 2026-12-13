@@ -15,12 +15,18 @@
     "enableVirtualRemote_desc": "Använd en virtuell fjärrkontroll via I2C. Lämna inaktiverad för enheter som endast använder RF.",
     "virtualRemoteType": "Typ av virtuell fjärrkontroll",
     "virtualRemoteIndex": "Index för virtuell fjärrkontroll",
-    "refreshInterval": "Uppdateringsintervall (sekunder)"
+    "refreshInterval": "Uppdateringsintervall (sekunder)",
+    "kwhMeter": "kWh-mätare"
   },
   "errors": {
     "device_unreachable": "Enheten är inte nåbar. Kontrollera IP-adressen och nätverksanslutningen.",
     "api_v2_required": "Boostläge kräver REST API v2 (firmware 3.0.0 eller senare).",
     "timer_firmware": "Timern kräver firmware 3.4.0 eller senare på modulen.",
-    "timer_api_v2": "Timern kräver REST API v2."
+    "timer_api_v2": "Timern kräver REST API v2.",
+    "kwh_unsupported": "RF-kWh-mätare kräver firmware 3.4.0 eller senare på modulen.",
+    "kwh_disabled": "Avläsning av kWh-mätare är avstängd på modulen, eller så har modulen ingen RF-modul.",
+    "kwh_no_meters": "Inga kWh-mätare är konfigurerade på modulen. Lägg först till dem på modulens sida 'kWh meters'.",
+    "kwh_meter_removed": "Den här mätaren är inte längre konfigurerad på modulen.",
+    "kwh_stale": "Ingen ny avläsning från den här mätaren."
   }
 }

@@ -50,11 +50,11 @@ The user sees when a meter stopped reporting.
 ### Functional Requirements
 
 - **FR-001**: Users MUST be able to add each configured RF kWh meter as a separate device.
-- **FR-002**: The device MUST show the meter's cumulative energy in kWh and take part in Homey Energy.
+- **FR-002**: The device MUST show the meter's cumulative energy registers in kWh and be able to take part in Homey Energy (see FR-006).
 - **FR-003**: The device MUST be marked unavailable when readings are stale or the meter is gone.
 - **FR-004**: Existing devices on the same module MUST NOT be affected.
 - **FR-005**: All new user-facing texts MUST be available in all app languages.
-- **FR-006**: The mapping of the three registers E1, E2 and E3 to Homey values MUST be [NEEDS CLARIFICATION: what do E1, E2 and E3 measure (tariffs, consumed/returned, or separate circuits), and which should count in Energy?]
+- **FR-006**: E1, E2 and E3 MUST be shown separately under neutral names. Nothing MUST count in Homey Energy until the user chooses, per meter, a register and whether it is consumption or solar production.
 
 ### Key Entities
 
@@ -70,6 +70,7 @@ The user sees when a meter stopped reporting.
 
 ## Assumptions
 
+- What E1, E2 and E3 measure is unknown: the firmware 3.4.0 sources (read 2026-12-13) say the counter semantics are not confirmed; single-phase meters fill only E1, the Klimaatgarant heat pump meter fills all three. Open question for the module maker.
 - Requires module firmware 3.4.0 or newer with an RF module, and meter polling enabled on the module.
 - Configuring meters and their poll interval stays on the module.
 - Technical reference for planning: `GET /api/v2/kwhmeters` (enabled, interval, kwhmeters by RF id with e1_kwh, e2_kwh, e3_kwh, lastseen, configured).

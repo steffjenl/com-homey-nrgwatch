@@ -15,12 +15,18 @@
     "enableVirtualRemote_desc": "Verwenden Sie eine über I2C verbundene virtuelle Fernbedienung. Für reine RF-Geräte deaktiviert lassen.",
     "virtualRemoteType": "Typ der virtuellen Fernbedienung",
     "virtualRemoteIndex": "Index der virtuellen Fernbedienung",
-    "refreshInterval": "Aktualisierungsintervall (Sekunden)"
+    "refreshInterval": "Aktualisierungsintervall (Sekunden)",
+    "kwhMeter": "kWh-Zähler"
   },
   "errors": {
     "device_unreachable": "Gerät ist nicht erreichbar. Überprüfen Sie die IP-Adresse und Netzwerkverbindung.",
     "api_v2_required": "Der Boost-Modus erfordert REST API v2 (Firmware 3.0.0 oder neuer).",
     "timer_firmware": "Der Timer erfordert Firmware 3.4.0 oder neuer auf dem Modul.",
-    "timer_api_v2": "Der Timer erfordert REST API v2."
+    "timer_api_v2": "Der Timer erfordert REST API v2.",
+    "kwh_unsupported": "RF-kWh-Zähler benötigen Firmware 3.4.0 oder neuer auf dem Modul.",
+    "kwh_disabled": "Die Abfrage der kWh-Zähler ist am Modul ausgeschaltet, oder das Modul hat kein RF-Modul.",
+    "kwh_no_meters": "Am Modul sind keine kWh-Zähler eingerichtet. Fügen Sie sie zuerst auf der Seite 'kWh meters' des Moduls hinzu.",
+    "kwh_meter_removed": "Dieser Zähler ist nicht mehr am Modul eingerichtet.",
+    "kwh_stale": "Keine aktuellen Messwerte von diesem Zähler."
   }
 }

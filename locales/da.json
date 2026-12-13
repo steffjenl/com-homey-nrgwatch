@@ -15,12 +15,18 @@
     "enableVirtualRemote_desc": "Brug en virtuel fjernbetjening via I2C. Lad den være deaktiveret for enheder, der kun bruger RF.",
     "virtualRemoteType": "Type virtuel fjernbetjening",
     "virtualRemoteIndex": "Indeks for virtuel fjernbetjening",
-    "refreshInterval": "Opdateringsinterval (sekunder)"
+    "refreshInterval": "Opdateringsinterval (sekunder)",
+    "kwhMeter": "kWh-måler"
   },
   "errors": {
     "device_unreachable": "Enheden er ikke tilgængelig. Kontroller IP-adressen og netværksforbindelsen.",
     "api_v2_required": "Boost-tilstand kræver REST API v2 (firmware 3.0.0 eller nyere).",
     "timer_firmware": "Timeren kræver firmware 3.4.0 eller nyere på modulet.",
-    "timer_api_v2": "Timeren kræver REST API v2."
+    "timer_api_v2": "Timeren kræver REST API v2.",
+    "kwh_unsupported": "RF-kWh-målere kræver firmware 3.4.0 eller nyere på modulet.",
+    "kwh_disabled": "Aflæsning af kWh-målere er slået fra på modulet, eller modulet har intet RF-modul.",
+    "kwh_no_meters": "Der er ingen kWh-målere konfigureret på modulet. Tilføj dem først på modulets side 'kWh meters'.",
+    "kwh_meter_removed": "Denne måler er ikke længere konfigureret på modulet.",
+    "kwh_stale": "Ingen nylig aflæsning fra denne måler."
   }
 }

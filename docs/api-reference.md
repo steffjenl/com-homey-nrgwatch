@@ -141,6 +141,14 @@ Starts the timer for 1–255 whole minutes: `{ command: 'timer', duration }` ove
 
 ---
 
+#### `async getKwhMeters()` → `Promise<{enabled, interval, timestamp, meters}>`
+
+`GET /api/v2/kwhmeters`, firmware 3.4.0+. `meters` are the entries of `data.kwhmeters` (`id, name, e1_kwh, e2_kwh, e3_kwh, lastseen, frames, configured`), including meters that are only heard.
+
+**Throws**: `error.code` `KWH_UNSUPPORTED` on a 404; other request errors unchanged.
+
+---
+
 #### `async getSpeedInfo()` → `Promise<Object>`
 
 `GET /api/v2/speed` — **REST API v2 only** (throws when `useApiV2` is disabled).
