@@ -346,7 +346,25 @@ GET /api.html?get=ithostatus[&username=<u>&password=<p>]
 | 36 | DHW mode | 0 Eco, 2 Comfort, 3 Blocked |
 | 37 | Reset all faults | 1 |
 
-### WPU settings
+### WPU faults (firmware 3.4.0+)
+
+`GET /api/v2/wpu/faults`, polled every 60 s by `lib/wpu-faults.js` when REST API v2 is on. Source: `handleGetWpuFaults` / `getWpuFaultsJSON` on the firmware `develop` branch.
+
+```json
+{ "status": "success", "data": { "state": "fault", "fault": "high pressure active",
+  "active": [{ "code": 17, "text": "high pressure active" }], "reported": [],
+  "list_version": 25, "age": 4, "timestamp": 1765650000 } }
+```
+
+| Response | App behaviour |
+|---|---|
+| `state` `ok` / `fault`, `age` <= 300 s | shown; `active` is used, `reported` is ignored |
+| `state` `unknown`, no `age`, or `age` > 300 s | unknown (never "no fault") |
+| HTTP 404 (firmware before 3.4.0) | no fault capabilities are added; existing ones become unknown |
+| `fail` (not a heat pump yet) or request error | last state kept up to 300 s, then unknown |
+
+The module polls the unit with its status update frequency (default 10 s). A frequency above 300 s makes the faults show as unknown most of the time. Unrecognised codes have text `unknown`. Code 16 is "manual operation active"; the app ignores it, because the user switches that on (the existing manual operation capability shows it).
+
 
 Setting indexes are **not** fixed: they differ per heat pump firmware version. Never write an index without first reading `GET /api/v2/settings?index=N` and comparing `data.label`. `PUT` also requires the settings API enabled and the index listed under "Activate settings indexes" on the module.
 

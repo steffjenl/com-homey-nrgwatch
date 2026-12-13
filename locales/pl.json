@@ -21,6 +21,12 @@
     "device_unreachable": "Urządzenie jest niedostępne. Sprawdź adres IP i połączenie sieciowe.",
     "api_v2_required": "Tryb boost wymaga REST API v2 (firmware 3.0.0 lub nowszy).",
     "timer_firmware": "Timer wymaga oprogramowania modułu 3.4.0 lub nowszego.",
-    "timer_api_v2": "Timer wymaga REST API v2."
+    "timer_api_v2": "Timer wymaga REST API v2.",
+    "wpu_fault_unknown": "Stan usterek pompy ciepła jest nieznany. Wymagane jest oprogramowanie modułu 3.4.0 lub nowsze oraz REST API v2."
+  },
+  "wpu_faults": {
+    "none": "Brak usterki",
+    "unknown": "Nieznany",
+    "code": "Usterka __code__"
   }
 }

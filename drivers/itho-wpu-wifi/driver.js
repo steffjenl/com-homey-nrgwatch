@@ -32,6 +32,14 @@ module.exports = class IthoWpuWifiDriver extends Homey.Driver {
         .registerRunListener(async (args) => args.device.getCapabilityValue(capability) === true);
     }
 
+    // Unknown is neither yes nor no, also when the card is inverted
+    this.homey.flow.getConditionCard('wpu_fault_active')
+      .registerRunListener(async (args) => {
+        const active = args.device.getCapabilityValue('alarm_generic.wpu_fault');
+        if (typeof active !== 'boolean') throw new Error(this.homey.__('errors.wpu_fault_unknown'));
+        return active;
+      });
+
     const action = (cardId, run) => this.homey.flow.getActionCard(cardId)
       .registerRunListener(async (args) => {
         await run(args.device, args);

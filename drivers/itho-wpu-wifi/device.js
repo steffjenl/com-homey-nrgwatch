@@ -3,6 +3,7 @@
 const Homey = require('homey');
 const NRGWatchApi = require('../../lib/nrgwatch-api');
 const RateTracker = require('../../lib/rate-tracker');
+const WpuFaultMonitor = require('../../lib/wpu-faults');
 
 /** Number of consecutive poll failures before marking device unavailable */
 const FAILURE_THRESHOLD = 3;
@@ -80,6 +81,10 @@ module.exports = class IthoWpuWifi extends Homey.Device {
 
     // Initial status update — never throw to prevent failed init
     await this.updateStatus().catch((err) => this.log('Initial poll failed (device may be offline):', err.message));
+
+    // Heat pump faults (firmware 3.4.0+), on their own interval
+    this._faultMonitor = new WpuFaultMonitor(this);
+    this._faultMonitor.start();
 
     // Start polling
     this.pollingInterval = this.homey.setInterval(() => {
@@ -357,6 +362,8 @@ module.exports = class IthoWpuWifi extends Homey.Device {
     this.api.websocket.connect();
 
     await this.updateStatus().catch((err) => this.log('Poll after settings change failed:', err.message));
+    this._faultMonitor.reset();
+    this._faultMonitor.poll().catch(this.error);
 
     this.homey.clearInterval(this.pollingInterval);
     this.pollingInterval = this.homey.setInterval(() => {
@@ -374,6 +381,7 @@ module.exports = class IthoWpuWifi extends Homey.Device {
     this._clearBoostTimer();
     this.homey.clearInterval(this.pollingInterval);
     this.homey.clearInterval(this.otaPollingInterval);
+    this._faultMonitor?.stop();
     await this.api.websocket.disconnect();
     this.log('IthoWpuWifi has been deleted');
   }

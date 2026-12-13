@@ -21,6 +21,12 @@
     "device_unreachable": "Gerät ist nicht erreichbar. Überprüfen Sie die IP-Adresse und Netzwerkverbindung.",
     "api_v2_required": "Der Boost-Modus erfordert REST API v2 (Firmware 3.0.0 oder neuer).",
     "timer_firmware": "Der Timer erfordert Firmware 3.4.0 oder neuer auf dem Modul.",
-    "timer_api_v2": "Der Timer erfordert REST API v2."
+    "timer_api_v2": "Der Timer erfordert REST API v2.",
+    "wpu_fault_unknown": "Der Störungsstatus der Wärmepumpe ist unbekannt. Dafür sind Modul-Firmware 3.4.0 oder neuer und REST API v2 erforderlich."
+  },
+  "wpu_faults": {
+    "none": "Keine Störung",
+    "unknown": "Unbekannt",
+    "code": "Störung __code__"
   }
 }

@@ -21,6 +21,12 @@
     "device_unreachable": "Apparaat is niet bereikbaar. Controleer het IP-adres en de netwerkverbinding.",
     "api_v2_required": "Boostmodus vereist REST API v2 (firmware 3.0.0 of nieuwer).",
     "timer_firmware": "De timer vereist firmware 3.4.0 of nieuwer op de module.",
-    "timer_api_v2": "De timer vereist REST API v2."
+    "timer_api_v2": "De timer vereist REST API v2.",
+    "wpu_fault_unknown": "De storingsstatus van de warmtepomp is onbekend. Hiervoor is modulefirmware 3.4.0 of nieuwer en REST API v2 nodig."
+  },
+  "wpu_faults": {
+    "none": "Geen storing",
+    "unknown": "Onbekend",
+    "code": "Storing __code__"
   }
 }

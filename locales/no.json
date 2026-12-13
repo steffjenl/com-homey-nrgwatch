@@ -21,6 +21,12 @@
     "device_unreachable": "Enheten er ikke tilgjengelig. Kontroller IP-adressen og nettverkstilkoblingen.",
     "api_v2_required": "Boost-modus krever REST API v2 (fastvare 3.0.0 eller nyere).",
     "timer_firmware": "Timeren krever firmware 3.4.0 eller nyere på modulen.",
-    "timer_api_v2": "Timeren krever REST API v2."
+    "timer_api_v2": "Timeren krever REST API v2.",
+    "wpu_fault_unknown": "Feilstatusen til varmepumpen er ukjent. Dette krever fastvare 3.4.0 eller nyere på modulen og REST API v2."
+  },
+  "wpu_faults": {
+    "none": "Ingen feil",
+    "unknown": "Ukjent",
+    "code": "Feil __code__"
   }
 }

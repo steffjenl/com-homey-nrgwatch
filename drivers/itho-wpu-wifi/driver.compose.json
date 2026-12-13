@@ -95,6 +95,38 @@
     "xlarge": "{{driverAssetsPath}}/images/xlarge.png"
   },
   "capabilitiesOptions": {
+    "alarm_generic.wpu_fault": {
+      "title": {
+        "en": "Heat pump fault",
+        "nl": "Storing warmtepomp",
+        "de": "Störung Wärmepumpe",
+        "fr": "Défaut pompe à chaleur",
+        "it": "Guasto pompa di calore",
+        "sv": "Fel på värmepumpen",
+        "no": "Feil på varmepumpe",
+        "es": "Avería bomba de calor",
+        "da": "Fejl på varmepumpe",
+        "ru": "Неисправность теплового насоса",
+        "pl": "Usterka pompy ciepła",
+        "ko": "히트펌프 고장"
+      }
+    },
+    "measure_string.wpu_fault": {
+      "title": {
+        "en": "Fault description",
+        "nl": "Storingsomschrijving",
+        "de": "Störungsbeschreibung",
+        "fr": "Description du défaut",
+        "it": "Descrizione guasto",
+        "sv": "Felbeskrivning",
+        "no": "Feilbeskrivelse",
+        "es": "Descripción de la avería",
+        "da": "Fejlbeskrivelse",
+        "ru": "Описание неисправности",
+        "pl": "Opis usterki",
+        "ko": "고장 설명"
+      }
+    },
     "measure_temperature.outside": {
       "title": {
         "en": "Outside Temperature",

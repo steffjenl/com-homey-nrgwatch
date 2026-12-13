@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - `setTimer()` and flow cards `cve_start_timer` / `wtw_start_timer` (firmware 3.4.0+).
+- WPU faults (firmware 3.4.0+): `getWpuFaults()`, `lib/wpu-faults.js` (60 s poll), capabilities `alarm_generic.wpu_fault` and `measure_string.wpu_fault` (added only when the module has the endpoint), triggers `wpu_fault_detected` / `wpu_faults_cleared`, condition `wpu_fault_active`, store key `wpuFaultCodes`.
 
 ### Fixed
 - Flow action, condition and autocomplete listeners were registered per device on shared cards, so the last initialised device handled all of them. They are now registered once in `driver.js` and use `args.device`.

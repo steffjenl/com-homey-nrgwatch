@@ -1,6 +1,80 @@
 {
   "triggers": [
     {
+      "id": "wpu_fault_detected",
+      "title": {
+        "en": "A heat pump fault is detected",
+        "nl": "Een storing van de warmtepomp is gemeld",
+        "de": "Eine Störung der Wärmepumpe wurde gemeldet",
+        "fr": "Un défaut de la pompe à chaleur est détecté",
+        "it": "È stato rilevato un guasto della pompa di calore",
+        "sv": "Ett fel på värmepumpen har upptäckts",
+        "no": "En feil på varmepumpen er oppdaget",
+        "es": "Se detecta una avería de la bomba de calor",
+        "da": "En fejl på varmepumpen er registreret",
+        "ru": "Обнаружена неисправность теплового насоса",
+        "pl": "Wykryto usterkę pompy ciepła",
+        "ko": "히트펌프 고장이 감지됨"
+      },
+      "tokens": [
+        {
+          "name": "code",
+          "type": "number",
+          "title": {
+            "en": "Fault code",
+            "nl": "Storingscode",
+            "de": "Störungscode",
+            "fr": "Code de défaut",
+            "it": "Codice guasto",
+            "sv": "Felkod",
+            "no": "Feilkode",
+            "es": "Código de avería",
+            "da": "Fejlkode",
+            "ru": "Код неисправности",
+            "pl": "Kod usterki",
+            "ko": "고장 코드"
+          },
+          "example": 17
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "title": {
+            "en": "Fault description",
+            "nl": "Storingsomschrijving",
+            "de": "Störungsbeschreibung",
+            "fr": "Description du défaut",
+            "it": "Descrizione guasto",
+            "sv": "Felbeskrivning",
+            "no": "Feilbeskrivelse",
+            "es": "Descripción de la avería",
+            "da": "Fejlbeskrivelse",
+            "ru": "Описание неисправности",
+            "pl": "Opis usterki",
+            "ko": "고장 설명"
+          },
+          "example": "high pressure active"
+        }
+      ]
+    },
+    {
+      "id": "wpu_faults_cleared",
+      "title": {
+        "en": "All heat pump faults are cleared",
+        "nl": "Alle storingen van de warmtepomp zijn verholpen",
+        "de": "Alle Störungen der Wärmepumpe sind behoben",
+        "fr": "Tous les défauts de la pompe à chaleur sont résolus",
+        "it": "Tutti i guasti della pompa di calore sono risolti",
+        "sv": "Alla fel på värmepumpen är åtgärdade",
+        "no": "Alle feil på varmepumpen er borte",
+        "es": "Todas las averías de la bomba de calor están resueltas",
+        "da": "Alle fejl på varmepumpen er væk",
+        "ru": "Все неисправности теплового насоса устранены",
+        "pl": "Wszystkie usterki pompy ciepła ustąpiły",
+        "ko": "히트펌프의 모든 고장이 해제됨"
+      }
+    },
+    {
       "id": "wpu_device_offline",
       "title": {
         "en": "Device went offline",
@@ -1298,6 +1372,23 @@
     }
   ],
   "conditions": [
+    {
+      "id": "wpu_fault_active",
+      "title": {
+        "en": "A fault is !{{active|not active}}",
+        "nl": "Een storing is !{{actief|niet actief}}",
+        "de": "Eine Störung ist !{{aktiv|nicht aktiv}}",
+        "fr": "Un défaut est !{{actif|inactif}}",
+        "it": "Un guasto è !{{attivo|non attivo}}",
+        "sv": "Ett fel är !{{aktivt|inte aktivt}}",
+        "no": "En feil er !{{aktiv|ikke aktiv}}",
+        "es": "Una avería !{{está|no está}} activa",
+        "da": "En fejl er !{{aktiv|ikke aktiv}}",
+        "ru": "Неисправность !{{активна|не активна}}",
+        "pl": "Usterka jest !{{aktywna|nieaktywna}}",
+        "ko": "고장이 !{{있음|없음}}"
+      }
+    },
     {
       "id": "wpu_compressor_running",
       "title": {

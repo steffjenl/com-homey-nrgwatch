@@ -21,6 +21,12 @@
     "device_unreachable": "El dispositivo no es accesible. Compruebe la dirección IP y la conexión de red.",
     "api_v2_required": "El modo boost requiere la API REST v2 (firmware 3.0.0 o posterior).",
     "timer_firmware": "El temporizador requiere el firmware 3.4.0 o posterior en el módulo.",
-    "timer_api_v2": "El temporizador requiere la API REST v2."
+    "timer_api_v2": "El temporizador requiere la API REST v2.",
+    "wpu_fault_unknown": "El estado de avería de la bomba de calor es desconocido. Se necesita el firmware 3.4.0 o posterior en el módulo y REST API v2."
+  },
+  "wpu_faults": {
+    "none": "Sin avería",
+    "unknown": "Desconocido",
+    "code": "Avería __code__"
   }
 }

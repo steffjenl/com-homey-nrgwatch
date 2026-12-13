@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - CVE and WTW: flow action "Start timer for N minutes" (1–255). Requires module firmware 3.4.0 or newer
+- WPU: heat pump faults on the device (alarm and description), flow triggers for a new fault and for all faults cleared, and a condition "A fault is active". Requires module firmware 3.4.0 or newer
 
 ## [1.4.1] - 2026-12-13 
 

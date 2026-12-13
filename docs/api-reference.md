@@ -188,6 +188,14 @@ Returns `data.ota`:
 
 ---
 
+#### `async getWpuFaults()` → `Promise<Object|null>`
+
+`GET /api/v2/wpu/faults` — module firmware 3.4.0 or newer, heat pump units. Returns `{ state, fault, active: [{code, text}], reported, list_version, age }`; `null` when REST API v2 is off or the module answers 404 (older firmware).
+
+**Throws**: `Error` if the request fails (also on non-heat-pump units) or the response has no `active` list.
+
+---
+
 #### `async findSettingIndex(setting)` → `Promise<number>`
 
 Looks up the index of a `WPU_SETTINGS` key on the connected unit: `GET /api/v2/settings?index=N` for each candidate index until `data.label` equals the expected label. A found index is cached and re-checked on every call. `setSettings()` clears the cache.
