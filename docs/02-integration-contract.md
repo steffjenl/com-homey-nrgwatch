@@ -331,6 +331,12 @@ GET /api.html?get=ithostatus[&username=<u>&password=<p>]
 
 ---
 
+### AutoTemp rooms (firmware 3.4.0+, read-only)
+
+`GET /api/v2/autotemp/rooms` returns the module's last read; `POST /api/v2/autotemp/rooms/refresh` reads again (202, or 409 while busy; the web client accepts 202). The module does not read by itself, so the app starts a read on state `none` or `stale`. Room temperature and setpoint come from `GET /api/v2/ithostatus` (`Room N temp` / `Room N setp`, or `room-n-temp` / `room-n-setp`; N 1 = thermostat A) and need Itho status polling on the module. AutoTemp units are `itho_mfr` 0 with `itho_deviceid` 15 or 48. The app never writes to the AutoTemp and does not use `PUT /api/v2/autotemp/rooms`.
+
+---
+
 ### WPU manual control (4030)
 
 `POST /api/v2/wpu/manual_control` with `{ index, datatype, value, checked }`. Indexes are fixed, from the module wiki page "Itho WPU Heat pump support":

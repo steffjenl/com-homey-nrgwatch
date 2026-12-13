@@ -21,6 +21,22 @@
     "device_unreachable": "Enheten är inte nåbar. Kontrollera IP-adressen och nätverksanslutningen.",
     "api_v2_required": "Boostläge kräver REST API v2 (firmware 3.0.0 eller senare).",
     "timer_firmware": "Timern kräver firmware 3.4.0 eller senare på modulen.",
-    "timer_api_v2": "Timern kräver REST API v2."
+    "timer_api_v2": "Timern kräver REST API v2.",
+    "autotemp_firmware": "AutoTemp-rummen kräver firmware 3.4.0 eller nyare på modulen.",
+    "autotemp_other_device": "Modulen är inte ansluten till en AutoTemp."
+  },
+  "autotemp": {
+    "room": "Rum __letter__",
+    "setpoint": "__room__ börvärde",
+    "valves": "__room__ ventiler",
+    "no_warnings": "Inga",
+    "state_none": "Inte avläst än",
+    "state_reading": "Läser av",
+    "state_ok": "Avläst",
+    "state_partial": "Delvis: monterade ventiler okända",
+    "state_unsupported": "Stöds inte av denna AutoTemp",
+    "state_error": "Avläsningen misslyckades",
+    "state_firmware": "Kräver firmware 3.4.0",
+    "state_other_device": "Ingen AutoTemp ansluten"
   }
 }

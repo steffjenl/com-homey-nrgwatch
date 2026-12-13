@@ -21,6 +21,22 @@
     "device_unreachable": "장치에 연결할 수 없습니다. IP 주소와 네트워크 연결을 확인하세요.",
     "api_v2_required": "부스트 모드에는 REST API v2(펌웨어 3.0.0 이상)가 필요합니다.",
     "timer_firmware": "타이머를 사용하려면 모듈 펌웨어 3.4.0 이상이 필요합니다.",
-    "timer_api_v2": "타이머를 사용하려면 REST API v2가 필요합니다."
+    "timer_api_v2": "타이머를 사용하려면 REST API v2가 필요합니다.",
+    "autotemp_firmware": "AutoTemp 방 기능에는 모듈 펌웨어 3.4.0 이상이 필요합니다.",
+    "autotemp_other_device": "모듈이 AutoTemp에 연결되어 있지 않습니다."
+  },
+  "autotemp": {
+    "room": "방 __letter__",
+    "setpoint": "__room__ 설정 온도",
+    "valves": "__room__ 밸브",
+    "no_warnings": "없음",
+    "state_none": "아직 읽지 않음",
+    "state_reading": "읽는 중",
+    "state_ok": "읽음",
+    "state_partial": "부분: 장착된 밸브 알 수 없음",
+    "state_unsupported": "이 AutoTemp에서 지원되지 않음",
+    "state_error": "읽기 실패",
+    "state_firmware": "펌웨어 3.4.0 필요",
+    "state_other_device": "연결된 AutoTemp 없음"
   }
 }

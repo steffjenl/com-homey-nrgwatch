@@ -21,6 +21,22 @@
     "device_unreachable": "Устройство недоступно. Проверьте IP-адрес и сетевое соединение.",
     "api_v2_required": "Для режима буст требуется REST API v2 (прошивка 3.0.0 или новее).",
     "timer_firmware": "Для таймера требуется прошивка модуля 3.4.0 или новее.",
-    "timer_api_v2": "Для таймера требуется REST API v2."
+    "timer_api_v2": "Для таймера требуется REST API v2.",
+    "autotemp_firmware": "Для комнат AutoTemp нужна прошивка модуля 3.4.0 или новее.",
+    "autotemp_other_device": "Модуль не подключён к AutoTemp."
+  },
+  "autotemp": {
+    "room": "Комната __letter__",
+    "setpoint": "__room__ уставка",
+    "valves": "__room__ клапаны",
+    "no_warnings": "Нет",
+    "state_none": "Ещё не прочитана",
+    "state_reading": "Чтение",
+    "state_ok": "Прочитана",
+    "state_partial": "Частично: установленные клапаны неизвестны",
+    "state_unsupported": "Не поддерживается этим AutoTemp",
+    "state_error": "Ошибка чтения",
+    "state_firmware": "Нужна прошивка 3.4.0",
+    "state_other_device": "AutoTemp не подключён"
   }
 }

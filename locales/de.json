@@ -21,6 +21,22 @@
     "device_unreachable": "Gerät ist nicht erreichbar. Überprüfen Sie die IP-Adresse und Netzwerkverbindung.",
     "api_v2_required": "Der Boost-Modus erfordert REST API v2 (Firmware 3.0.0 oder neuer).",
     "timer_firmware": "Der Timer erfordert Firmware 3.4.0 oder neuer auf dem Modul.",
-    "timer_api_v2": "Der Timer erfordert REST API v2."
+    "timer_api_v2": "Der Timer erfordert REST API v2.",
+    "autotemp_firmware": "Für die AutoTemp-Räume ist Firmware 3.4.0 oder neuer auf dem Modul erforderlich.",
+    "autotemp_other_device": "Das Modul ist nicht mit einem AutoTemp verbunden."
+  },
+  "autotemp": {
+    "room": "Raum __letter__",
+    "setpoint": "__room__ Solltemperatur",
+    "valves": "__room__ Ventile",
+    "no_warnings": "Keine",
+    "state_none": "Noch nicht ausgelesen",
+    "state_reading": "Wird ausgelesen",
+    "state_ok": "Ausgelesen",
+    "state_partial": "Teilweise: verbaute Ventile unbekannt",
+    "state_unsupported": "Von diesem AutoTemp nicht unterstützt",
+    "state_error": "Auslesen fehlgeschlagen",
+    "state_firmware": "Firmware 3.4.0 erforderlich",
+    "state_other_device": "Kein AutoTemp verbunden"
   }
 }

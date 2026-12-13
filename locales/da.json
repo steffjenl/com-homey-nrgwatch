@@ -21,6 +21,22 @@
     "device_unreachable": "Enheden er ikke tilgængelig. Kontroller IP-adressen og netværksforbindelsen.",
     "api_v2_required": "Boost-tilstand kræver REST API v2 (firmware 3.0.0 eller nyere).",
     "timer_firmware": "Timeren kræver firmware 3.4.0 eller nyere på modulet.",
-    "timer_api_v2": "Timeren kræver REST API v2."
+    "timer_api_v2": "Timeren kræver REST API v2.",
+    "autotemp_firmware": "AutoTemp-rummene kræver firmware 3.4.0 eller nyere på modulet.",
+    "autotemp_other_device": "Modulet er ikke forbundet til en AutoTemp."
+  },
+  "autotemp": {
+    "room": "Rum __letter__",
+    "setpoint": "__room__ setpunkt",
+    "valves": "__room__ ventiler",
+    "no_warnings": "Ingen",
+    "state_none": "Ikke aflæst endnu",
+    "state_reading": "Aflæser",
+    "state_ok": "Aflæst",
+    "state_partial": "Delvis: monterede ventiler ukendt",
+    "state_unsupported": "Understøttes ikke af denne AutoTemp",
+    "state_error": "Aflæsning mislykkedes",
+    "state_firmware": "Kræver firmware 3.4.0",
+    "state_other_device": "Ingen AutoTemp forbundet"
   }
 }

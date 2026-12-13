@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - `setTimer()` and flow cards `cve_start_timer` / `wtw_start_timer` (firmware 3.4.0+).
+- Driver `itho-autotemp-wifi` (read-only, firmware 3.4.0+) with flow card `autotemp_refresh_rooms`, `getAutotempRooms()` / `refreshAutotempRooms()`; the web client now accepts HTTP 202. Untested on AutoTemp hardware.
 
 ### Fixed
 - Flow action, condition and autocomplete listeners were registered per device on shared cards, so the last initialised device handled all of them. They are now registered once in `driver.js` and use `args.device`.

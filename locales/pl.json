@@ -21,6 +21,22 @@
     "device_unreachable": "Urządzenie jest niedostępne. Sprawdź adres IP i połączenie sieciowe.",
     "api_v2_required": "Tryb boost wymaga REST API v2 (firmware 3.0.0 lub nowszy).",
     "timer_firmware": "Timer wymaga oprogramowania modułu 3.4.0 lub nowszego.",
-    "timer_api_v2": "Timer wymaga REST API v2."
+    "timer_api_v2": "Timer wymaga REST API v2.",
+    "autotemp_firmware": "Pomieszczenia AutoTemp wymagają firmware 3.4.0 lub nowszego na module.",
+    "autotemp_other_device": "Moduł nie jest podłączony do AutoTemp."
+  },
+  "autotemp": {
+    "room": "Pomieszczenie __letter__",
+    "setpoint": "__room__ temperatura zadana",
+    "valves": "__room__ zawory",
+    "no_warnings": "Brak",
+    "state_none": "Jeszcze nie odczytano",
+    "state_reading": "Odczytywanie",
+    "state_ok": "Odczytano",
+    "state_partial": "Częściowo: zamontowane zawory nieznane",
+    "state_unsupported": "Nieobsługiwane przez ten AutoTemp",
+    "state_error": "Odczyt nieudany",
+    "state_firmware": "Wymaga firmware 3.4.0",
+    "state_other_device": "Brak podłączonego AutoTemp"
   }
 }

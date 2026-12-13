@@ -21,6 +21,22 @@
     "device_unreachable": "L'appareil n'est pas joignable. Vérifiez l'adresse IP et la connexion réseau.",
     "api_v2_required": "Le mode boost nécessite l'API REST v2 (firmware 3.0.0 ou plus récent).",
     "timer_firmware": "La minuterie nécessite le firmware 3.4.0 ou plus récent sur le module.",
-    "timer_api_v2": "La minuterie nécessite l’API REST v2."
+    "timer_api_v2": "La minuterie nécessite l’API REST v2.",
+    "autotemp_firmware": "Les pièces AutoTemp nécessitent le firmware 3.4.0 ou plus récent sur le module.",
+    "autotemp_other_device": "Le module n’est pas connecté à un AutoTemp."
+  },
+  "autotemp": {
+    "room": "Pièce __letter__",
+    "setpoint": "__room__ consigne",
+    "valves": "__room__ vannes",
+    "no_warnings": "Aucun",
+    "state_none": "Pas encore lu",
+    "state_reading": "Lecture en cours",
+    "state_ok": "Lue",
+    "state_partial": "Partielle : vannes installées inconnues",
+    "state_unsupported": "Non pris en charge par cet AutoTemp",
+    "state_error": "Échec de la lecture",
+    "state_firmware": "Firmware 3.4.0 requis",
+    "state_other_device": "Aucun AutoTemp connecté"
   }
 }

@@ -21,6 +21,22 @@
     "device_unreachable": "Il dispositivo non è raggiungibile. Controllare l'indirizzo IP e la connessione di rete.",
     "api_v2_required": "La modalità boost richiede l'API REST v2 (firmware 3.0.0 o successivo).",
     "timer_firmware": "Il timer richiede il firmware 3.4.0 o successivo sul modulo.",
-    "timer_api_v2": "Il timer richiede l’API REST v2."
+    "timer_api_v2": "Il timer richiede l’API REST v2.",
+    "autotemp_firmware": "Le stanze AutoTemp richiedono il firmware 3.4.0 o successivo sul modulo.",
+    "autotemp_other_device": "Il modulo non è collegato a un AutoTemp."
+  },
+  "autotemp": {
+    "room": "Stanza __letter__",
+    "setpoint": "__room__ temperatura impostata",
+    "valves": "__room__ valvole",
+    "no_warnings": "Nessuno",
+    "state_none": "Non ancora letta",
+    "state_reading": "Lettura in corso",
+    "state_ok": "Letta",
+    "state_partial": "Parziale: valvole installate sconosciute",
+    "state_unsupported": "Non supportata da questo AutoTemp",
+    "state_error": "Lettura non riuscita",
+    "state_firmware": "Richiede il firmware 3.4.0",
+    "state_other_device": "Nessun AutoTemp collegato"
   }
 }

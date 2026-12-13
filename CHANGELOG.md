@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - CVE and WTW: flow action "Start timer for N minutes" (1–255). Requires module firmware 3.4.0 or newer
+- AutoTemp: new read-only device with rooms, valves, configuration warnings, room temperatures and setpoints. Requires module firmware 3.4.0 or newer. Not yet tested on an AutoTemp
 
 ## [1.4.1] - 2026-12-13 
 

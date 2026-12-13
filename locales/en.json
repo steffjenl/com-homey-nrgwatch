@@ -23,6 +23,22 @@
     "device_unreachable": "Device is not reachable. Check the IP address and network connection.",
     "api_v2_required": "Boost mode requires REST API v2 (firmware 3.0.0 or newer).",
     "timer_firmware": "The timer requires firmware 3.4.0 or newer on the module.",
-    "timer_api_v2": "The timer requires REST API v2."
+    "timer_api_v2": "The timer requires REST API v2.",
+    "autotemp_firmware": "AutoTemp rooms require firmware 3.4.0 or newer on the module.",
+    "autotemp_other_device": "The module is not connected to an AutoTemp."
+  },
+  "autotemp": {
+    "room": "Room __letter__",
+    "setpoint": "__room__ setpoint",
+    "valves": "__room__ valves",
+    "no_warnings": "None",
+    "state_none": "Not read yet",
+    "state_reading": "Reading",
+    "state_ok": "Read",
+    "state_partial": "Partial: fitted valves unknown",
+    "state_unsupported": "Not supported by this AutoTemp",
+    "state_error": "Reading failed",
+    "state_firmware": "Requires firmware 3.4.0",
+    "state_other_device": "No AutoTemp connected"
   }
 }

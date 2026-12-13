@@ -21,6 +21,22 @@
     "device_unreachable": "Apparaat is niet bereikbaar. Controleer het IP-adres en de netwerkverbinding.",
     "api_v2_required": "Boostmodus vereist REST API v2 (firmware 3.0.0 of nieuwer).",
     "timer_firmware": "De timer vereist firmware 3.4.0 of nieuwer op de module.",
-    "timer_api_v2": "De timer vereist REST API v2."
+    "timer_api_v2": "De timer vereist REST API v2.",
+    "autotemp_firmware": "Voor de AutoTemp-kamers is firmware 3.4.0 of nieuwer op de module nodig.",
+    "autotemp_other_device": "De module is niet met een AutoTemp verbonden."
+  },
+  "autotemp": {
+    "room": "Kamer __letter__",
+    "setpoint": "__room__ gewenste temperatuur",
+    "valves": "__room__ kleppen",
+    "no_warnings": "Geen",
+    "state_none": "Nog niet uitgelezen",
+    "state_reading": "Bezig met uitlezen",
+    "state_ok": "Uitgelezen",
+    "state_partial": "Gedeeltelijk: gemonteerde kleppen onbekend",
+    "state_unsupported": "Niet ondersteund door deze AutoTemp",
+    "state_error": "Uitlezen mislukt",
+    "state_firmware": "Firmware 3.4.0 vereist",
+    "state_other_device": "Geen AutoTemp verbonden"
   }
 }

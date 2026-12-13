@@ -1,0 +1,148 @@
+{
+  "name": {
+    "en": "NRG.Watch Itho AutoTemp Wifi"
+  },
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "lan"
+  ],
+  "class": "sensor",
+  "capabilities": [
+    "measure_string.read_state",
+    "measure_string.warnings",
+    "alarm_generic",
+    "button.refresh"
+  ],
+  "pair": [
+    {
+      "id": "loading",
+      "template": "loading",
+      "options": {
+        "text": {
+          "en": "Searching for devices",
+          "nl": "Zoeken naar apparaten",
+          "de": "Suche nach Geräten",
+          "fr": "Recherche d'appareils",
+          "it": "Ricerca dispositivi",
+          "sv": "Söker efter enheter",
+          "no": "Søker etter enheter",
+          "es": "Buscando dispositivos",
+          "da": "Søger efter enheder",
+          "ru": "Поиск устройств",
+          "pl": "Wyszukiwanie urządzeń",
+          "ko": "기기 검색 중"
+        }
+      }
+    },
+    {
+      "id": "set_ip"
+    },
+    {
+      "id": "set_settings"
+    },
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    },
+    {
+      "id": "done",
+      "template": "done"
+    }
+  ],
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png"
+  },
+  "capabilitiesOptions": {
+    "measure_string.read_state": {
+      "title": {
+        "en": "Room configuration",
+        "nl": "Kamerconfiguratie",
+        "de": "Raumkonfiguration",
+        "fr": "Configuration des pièces",
+        "it": "Configurazione stanze",
+        "sv": "Rumskonfiguration",
+        "no": "Romkonfigurasjon",
+        "es": "Configuración de habitaciones",
+        "da": "Rumkonfiguration",
+        "ru": "Конфигурация комнат",
+        "pl": "Konfiguracja pomieszczeń",
+        "ko": "방 구성"
+      },
+      "insights": false
+    },
+    "measure_string.warnings": {
+      "title": {
+        "en": "Configuration warnings",
+        "nl": "Configuratiewaarschuwingen",
+        "de": "Konfigurationswarnungen",
+        "fr": "Avertissements de configuration",
+        "it": "Avvisi di configurazione",
+        "sv": "Konfigurationsvarningar",
+        "no": "Konfigurasjonsadvarsler",
+        "es": "Advertencias de configuración",
+        "da": "Konfigurationsadvarsler",
+        "ru": "Предупреждения конфигурации",
+        "pl": "Ostrzeżenia konfiguracji",
+        "ko": "구성 경고"
+      },
+      "insights": false
+    },
+    "alarm_generic": {
+      "title": {
+        "en": "Configuration problem",
+        "nl": "Configuratieprobleem",
+        "de": "Konfigurationsproblem",
+        "fr": "Problème de configuration",
+        "it": "Problema di configurazione",
+        "sv": "Konfigurationsproblem",
+        "no": "Konfigurasjonsproblem",
+        "es": "Problema de configuración",
+        "da": "Konfigurationsproblem",
+        "ru": "Проблема конфигурации",
+        "pl": "Problem z konfiguracją",
+        "ko": "구성 문제"
+      }
+    },
+    "button.refresh": {
+      "maintenanceAction": true,
+      "title": {
+        "en": "Read rooms again",
+        "nl": "Kamers opnieuw uitlezen",
+        "de": "Räume neu auslesen",
+        "fr": "Relire les pièces",
+        "it": "Rileggi le stanze",
+        "sv": "Läs av rummen igen",
+        "no": "Les av rommene på nytt",
+        "es": "Volver a leer las habitaciones",
+        "da": "Aflæs rummene igen",
+        "ru": "Прочитать комнаты заново",
+        "pl": "Odczytaj pomieszczenia ponownie",
+        "ko": "방 다시 읽기"
+      },
+      "desc": {
+        "en": "Read the room configuration from the AutoTemp again. Nothing is changed.",
+        "nl": "Lees de kamerconfiguratie opnieuw uit de AutoTemp. Er wordt niets gewijzigd.",
+        "de": "Liest die Raumkonfiguration erneut aus dem AutoTemp. Es wird nichts geändert.",
+        "fr": "Relit la configuration des pièces depuis l’AutoTemp. Rien n’est modifié.",
+        "it": "Rilegge la configurazione delle stanze dall’AutoTemp. Non viene modificato nulla.",
+        "sv": "Läser av rumskonfigurationen från AutoTemp igen. Inget ändras.",
+        "no": "Leser romkonfigurasjonen fra AutoTemp på nytt. Ingenting endres.",
+        "es": "Vuelve a leer la configuración de habitaciones del AutoTemp. No se cambia nada.",
+        "da": "Aflæser rumkonfigurationen fra AutoTemp igen. Intet ændres.",
+        "ru": "Повторно читает конфигурацию комнат из AutoTemp. Ничего не изменяется.",
+        "pl": "Ponownie odczytuje konfigurację pomieszczeń z AutoTemp. Nic nie jest zmieniane.",
+        "ko": "AutoTemp에서 방 구성을 다시 읽습니다. 아무것도 변경되지 않습니다."
+      }
+    }
+  }
+}
