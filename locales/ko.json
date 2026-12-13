@@ -21,6 +21,8 @@
     "device_unreachable": "장치에 연결할 수 없습니다. IP 주소와 네트워크 연결을 확인하세요.",
     "api_v2_required": "부스트 모드에는 REST API v2(펌웨어 3.0.0 이상)가 필요합니다.",
     "timer_firmware": "타이머를 사용하려면 모듈 펌웨어 3.4.0 이상이 필요합니다.",
-    "timer_api_v2": "타이머를 사용하려면 REST API v2가 필요합니다."
+    "timer_api_v2": "타이머를 사용하려면 REST API v2가 필요합니다.",
+    "temporary_temp_firmware": "임시 실외 온도를 사용하려면 모듈에 펌웨어 3.4.0-beta2 이상이 필요합니다.",
+    "temporary_temp_api_v2": "임시 실외 온도를 사용하려면 REST API v2가 필요합니다."
   }
 }

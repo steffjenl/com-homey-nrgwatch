@@ -41,6 +41,9 @@ module.exports = class IthoWpuWifiDriver extends Homey.Driver {
     const onOff = (arg) => (argId(arg) === 'on' ? 1 : 0);
 
     action('wpu_set_outside_temp', (device, args) => device.flowSetOutsideTemp(args.temperature));
+    action('wpu_set_temporary_outside_temp', (device, args) => device.flowSetTemporaryOutsideTemp(
+      args.temperature, args.temporary_temperature, args.duration,
+    ));
     action('wpu_set_boost_mode', (device, args) => device._setBoostMode(argId(args.mode) === 'on'));
     action('wpu_boost_for_duration', (device, args) => device._boostForDuration(Number(args.duration)));
     action('wpu_set_setting', (device, args) => device.flowSetWpuSetting(args.setting, args.value));

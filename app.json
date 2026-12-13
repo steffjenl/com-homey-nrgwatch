@@ -1854,6 +1854,143 @@
             "max": 50,
             "step": 0.1
           }
+        ],
+        "hint": {
+          "en": "Ends an active temporary outside temperature. Firmware older than 3.4.0-beta2 drops the decimals.",
+          "nl": "Beëindigt een actieve tijdelijke buitentemperatuur. Firmware ouder dan 3.4.0-beta2 negeert de decimalen.",
+          "de": "Beendet eine aktive vorübergehende Außentemperatur. Firmware älter als 3.4.0-beta2 verwirft die Nachkommastellen.",
+          "fr": "Met fin à une température extérieure temporaire active. Un firmware antérieur à 3.4.0-beta2 ignore les décimales.",
+          "it": "Termina una temperatura esterna temporanea attiva. Il firmware precedente alla 3.4.0-beta2 ignora i decimali.",
+          "sv": "Avslutar en aktiv tillfällig utomhustemperatur. Firmware äldre än 3.4.0-beta2 tar bort decimalerna.",
+          "no": "Avslutter en aktiv midlertidig utetemperatur. Fastvare eldre enn 3.4.0-beta2 fjerner desimalene.",
+          "es": "Finaliza una temperatura exterior temporal activa. El firmware anterior a 3.4.0-beta2 descarta los decimales.",
+          "da": "Afslutter en aktiv midlertidig udetemperatur. Firmware ældre end 3.4.0-beta2 fjerner decimalerne.",
+          "ru": "Отменяет действующую временную наружную температуру. Прошивка старше 3.4.0-beta2 отбрасывает дробную часть.",
+          "pl": "Kończy aktywną tymczasową temperaturę zewnętrzną. Oprogramowanie starsze niż 3.4.0-beta2 pomija miejsca po przecinku.",
+          "ko": "활성화된 임시 실외 온도를 종료합니다. 3.4.0-beta2 이전 펌웨어는 소수점 이하를 버립니다."
+        }
+      },
+      {
+        "id": "wpu_set_temporary_outside_temp",
+        "title": {
+          "en": "Set a temporary outside temperature",
+          "nl": "Stel een tijdelijke buitentemperatuur in",
+          "de": "Vorübergehende Außentemperatur einstellen",
+          "fr": "Définir une température extérieure temporaire",
+          "it": "Imposta una temperatura esterna temporanea",
+          "sv": "Ställ in en tillfällig utomhustemperatur",
+          "no": "Angi en midlertidig utetemperatur",
+          "es": "Establecer una temperatura exterior temporal",
+          "da": "Indstil en midlertidig udetemperatur",
+          "ru": "Установить временную наружную температуру",
+          "pl": "Ustaw tymczasową temperaturę zewnętrzną",
+          "ko": "임시 실외 온도 설정"
+        },
+        "titleFormatted": {
+          "en": "Set outside temperature to [[temporary_temperature]] °C for [[duration]] minutes, then [[temperature]] °C",
+          "nl": "Stel buitentemperatuur in op [[temporary_temperature]] °C voor [[duration]] minuten, daarna [[temperature]] °C",
+          "de": "Außentemperatur für [[duration]] Minuten auf [[temporary_temperature]] °C einstellen, danach [[temperature]] °C",
+          "fr": "Définir la température extérieure à [[temporary_temperature]] °C pendant [[duration]] minutes, puis [[temperature]] °C",
+          "it": "Imposta la temperatura esterna a [[temporary_temperature]] °C per [[duration]] minuti, poi [[temperature]] °C",
+          "sv": "Ställ in utomhustemperatur till [[temporary_temperature]] °C i [[duration]] minuter, sedan [[temperature]] °C",
+          "no": "Angi utetemperatur til [[temporary_temperature]] °C i [[duration]] minutter, deretter [[temperature]] °C",
+          "es": "Establecer temperatura exterior a [[temporary_temperature]] °C durante [[duration]] minutos, después [[temperature]] °C",
+          "da": "Indstil udetemperatur til [[temporary_temperature]] °C i [[duration]] minutter, derefter [[temperature]] °C",
+          "ru": "Установить наружную температуру [[temporary_temperature]] °C на [[duration]] мин., затем [[temperature]] °C",
+          "pl": "Ustaw temperaturę zewnętrzną na [[temporary_temperature]] °C przez [[duration]] min, potem [[temperature]] °C",
+          "ko": "[[duration]]분 동안 실외 온도를 [[temporary_temperature]] °C로, 이후 [[temperature]] °C로 설정"
+        },
+        "hint": {
+          "en": "The heat pump ends the temporary value by itself. Requires firmware 3.4.0-beta2 or newer and the settings API enabled.",
+          "nl": "De warmtepomp beëindigt de tijdelijke waarde zelf. Vereist firmware 3.4.0-beta2 of nieuwer en de ingeschakelde instellingen-API.",
+          "de": "Die Wärmepumpe beendet den vorübergehenden Wert selbst. Erfordert Firmware 3.4.0-beta2 oder neuer und die aktivierte Einstellungs-API.",
+          "fr": "La pompe à chaleur met fin elle-même à la valeur temporaire. Nécessite le firmware 3.4.0-beta2 ou plus récent et l’API des réglages activée.",
+          "it": "La pompa di calore termina da sola il valore temporaneo. Richiede il firmware 3.4.0-beta2 o più recente e l’API delle impostazioni attivata.",
+          "sv": "Värmepumpen avslutar det tillfälliga värdet själv. Kräver firmware 3.4.0-beta2 eller nyare och aktiverat inställnings-API.",
+          "no": "Varmepumpen avslutter den midlertidige verdien selv. Krever fastvare 3.4.0-beta2 eller nyere og aktivert innstillings-API.",
+          "es": "La bomba de calor finaliza por sí sola el valor temporal. Requiere el firmware 3.4.0-beta2 o posterior y la API de ajustes activada.",
+          "da": "Varmepumpen afslutter selv den midlertidige værdi. Kræver firmware 3.4.0-beta2 eller nyere og aktiveret indstillings-API.",
+          "ru": "Тепловой насос сам отменяет временное значение. Требуется прошивка 3.4.0-beta2 или новее и включённый API настроек.",
+          "pl": "Pompa ciepła sama kończy wartość tymczasową. Wymaga oprogramowania 3.4.0-beta2 lub nowszego i włączonego API ustawień.",
+          "ko": "임시 값은 히트펌프가 스스로 종료합니다. 펌웨어 3.4.0-beta2 이상과 설정 API 활성화가 필요합니다."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=itho-wpu-wifi"
+          },
+          {
+            "name": "temporary_temperature",
+            "type": "number",
+            "title": {
+              "en": "Temporary temperature (°C)",
+              "nl": "Tijdelijke temperatuur (°C)",
+              "de": "Vorübergehende Temperatur (°C)",
+              "fr": "Température temporaire (°C)",
+              "it": "Temperatura temporanea (°C)",
+              "sv": "Tillfällig temperatur (°C)",
+              "no": "Midlertidig temperatur (°C)",
+              "es": "Temperatura temporal (°C)",
+              "da": "Midlertidig temperatur (°C)",
+              "ru": "Временная температура (°C)",
+              "pl": "Temperatura tymczasowa (°C)",
+              "ko": "임시 온도 (°C)"
+            },
+            "placeholder": {
+              "en": "3"
+            },
+            "min": -30,
+            "max": 50,
+            "step": 0.1
+          },
+          {
+            "name": "duration",
+            "type": "number",
+            "title": {
+              "en": "Duration (minutes)",
+              "nl": "Duur (minuten)",
+              "de": "Dauer (Minuten)",
+              "fr": "Durée (minutes)",
+              "it": "Durata (minuti)",
+              "sv": "Varaktighet (minuter)",
+              "no": "Varighet (minutter)",
+              "es": "Duración (minutos)",
+              "da": "Varighed (minutter)",
+              "ru": "Длительность (минуты)",
+              "pl": "Czas trwania (minuty)",
+              "ko": "지속 시간 (분)"
+            },
+            "placeholder": {
+              "en": "30"
+            },
+            "min": 1,
+            "step": 1
+          },
+          {
+            "name": "temperature",
+            "type": "number",
+            "title": {
+              "en": "Temperature afterwards (°C)",
+              "nl": "Temperatuur daarna (°C)",
+              "de": "Temperatur danach (°C)",
+              "fr": "Température ensuite (°C)",
+              "it": "Temperatura successiva (°C)",
+              "sv": "Temperatur därefter (°C)",
+              "no": "Temperatur etterpå (°C)",
+              "es": "Temperatura posterior (°C)",
+              "da": "Temperatur derefter (°C)",
+              "ru": "Температура после этого (°C)",
+              "pl": "Temperatura potem (°C)",
+              "ko": "이후 온도 (°C)"
+            },
+            "placeholder": {
+              "en": "8.5"
+            },
+            "min": -30,
+            "max": 50,
+            "step": 0.1
+          }
         ]
       },
       {

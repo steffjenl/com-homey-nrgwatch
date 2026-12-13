@@ -21,6 +21,8 @@
     "device_unreachable": "Enheten är inte nåbar. Kontrollera IP-adressen och nätverksanslutningen.",
     "api_v2_required": "Boostläge kräver REST API v2 (firmware 3.0.0 eller senare).",
     "timer_firmware": "Timern kräver firmware 3.4.0 eller senare på modulen.",
-    "timer_api_v2": "Timern kräver REST API v2."
+    "timer_api_v2": "Timern kräver REST API v2.",
+    "temporary_temp_firmware": "En tillfällig utomhustemperatur kräver firmware 3.4.0-beta2 eller nyare på modulen.",
+    "temporary_temp_api_v2": "En tillfällig utomhustemperatur kräver REST API v2."
   }
 }

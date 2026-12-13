@@ -21,6 +21,8 @@
     "device_unreachable": "Il dispositivo non è raggiungibile. Controllare l'indirizzo IP e la connessione di rete.",
     "api_v2_required": "La modalità boost richiede l'API REST v2 (firmware 3.0.0 o successivo).",
     "timer_firmware": "Il timer richiede il firmware 3.4.0 o successivo sul modulo.",
-    "timer_api_v2": "Il timer richiede l’API REST v2."
+    "timer_api_v2": "Il timer richiede l’API REST v2.",
+    "temporary_temp_firmware": "Una temperatura esterna temporanea richiede il firmware 3.4.0-beta2 o più recente sul modulo.",
+    "temporary_temp_api_v2": "Una temperatura esterna temporanea richiede REST API v2."
   }
 }
