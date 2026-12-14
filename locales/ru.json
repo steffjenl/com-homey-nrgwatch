@@ -30,7 +30,9 @@
     "kwh_meter_removed": "Этот счётчик больше не настроен на модуле.",
     "kwh_stale": "Нет свежих показаний от этого счётчика.",
     "autotemp_firmware": "Для комнат AutoTemp нужна прошивка модуля 3.4.0 или новее.",
-    "autotemp_other_device": "Модуль не подключён к AutoTemp."
+    "autotemp_other_device": "Модуль не подключён к AutoTemp.",
+    "temporary_temp_firmware": "Для временной наружной температуры требуется прошивка модуля 3.4.0-beta2 или новее.",
+    "temporary_temp_api_v2": "Для временной наружной температуры требуется REST API v2."
   },
   "wpu_faults": {
     "none": "Нет неисправностей",

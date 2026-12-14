@@ -30,7 +30,9 @@
     "kwh_meter_removed": "이 계량기는 더 이상 모듈에 설정되어 있지 않습니다.",
     "kwh_stale": "이 계량기에서 최근 수신한 값이 없습니다.",
     "autotemp_firmware": "AutoTemp 방 기능에는 모듈 펌웨어 3.4.0 이상이 필요합니다.",
-    "autotemp_other_device": "모듈이 AutoTemp에 연결되어 있지 않습니다."
+    "autotemp_other_device": "모듈이 AutoTemp에 연결되어 있지 않습니다.",
+    "temporary_temp_firmware": "임시 실외 온도를 사용하려면 모듈에 펌웨어 3.4.0-beta2 이상이 필요합니다.",
+    "temporary_temp_api_v2": "임시 실외 온도를 사용하려면 REST API v2가 필요합니다."
   },
   "wpu_faults": {
     "none": "고장 없음",

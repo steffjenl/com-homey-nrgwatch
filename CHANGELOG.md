@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - WPU: heat pump faults on the device (alarm and description), flow triggers for a new fault and for all faults cleared, and a condition "A fault is active". Requires module firmware 3.4.0 or newer
 - New device: RF kWh meter (Itho/Klimaatgarant), showing registers E1, E2 and E3. In the device settings you choose which one counts in Homey Energy. Requires module firmware 3.4.0 or newer with an RF module
 - AutoTemp: new read-only device with rooms, valves, configuration warnings, room temperatures and setpoints. Requires module firmware 3.4.0 or newer. Not yet tested on an AutoTemp
+- WPU: flow action "Set a temporary outside temperature": a second value for a number of minutes, after which the heat pump uses the normal value again. Requires module firmware 3.4.0-beta2 or newer and the settings API enabled. "Set outside temperature" ends an active temporary value
 
 ### Fixed
 - With more than one device of the same type, flow actions and conditions could act on the wrong device

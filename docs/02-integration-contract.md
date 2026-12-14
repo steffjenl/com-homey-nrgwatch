@@ -343,6 +343,18 @@ GET /api.html?get=ithostatus[&username=<u>&password=<p>]
 
 ---
 
+### WPU outside temperature
+
+`POST /api/v2/wpu/outside_temp`, needs the settings API enabled.
+
+- `{ "temp": 8.5 }`: the value the unit keeps. It also ends an active temporary value (the module sends a new CE30 message with the temporary value empty).
+- `{ "temp": 8.5, "temporary_temp": 3, "valid_until": 1797193800 }` (firmware 3.4.0-beta2+): the unit uses `temporary_temp` until `valid_until` (Unix time in seconds, from Homey's clock), then `temp`.
+- Older firmware, 3.4.0-beta1 included, ignores the temporary fields, applies `temp`, drops its decimals and answers success. The app therefore checks `installed_version` before sending them.
+- Success means the module accepted the request, not that the unit received it.
+- The module passes `valid_until` to the heat pump, so the unit decides when it expires.
+
+---
+
 ### WPU manual control (4030)
 
 `POST /api/v2/wpu/manual_control` with `{ index, datatype, value, checked }`. Indexes are fixed, from the module wiki page "Itho WPU Heat pump support":

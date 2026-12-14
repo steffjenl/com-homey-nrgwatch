@@ -30,7 +30,9 @@
     "kwh_meter_removed": "Ce compteur n'est plus configuré sur le module.",
     "kwh_stale": "Aucun relevé récent de ce compteur.",
     "autotemp_firmware": "Les pièces AutoTemp nécessitent le firmware 3.4.0 ou plus récent sur le module.",
-    "autotemp_other_device": "Le module n’est pas connecté à un AutoTemp."
+    "autotemp_other_device": "Le module n’est pas connecté à un AutoTemp.",
+    "temporary_temp_firmware": "Une température extérieure temporaire nécessite le firmware 3.4.0-beta2 ou plus récent sur le module.",
+    "temporary_temp_api_v2": "Une température extérieure temporaire nécessite REST API v2."
   },
   "wpu_faults": {
     "none": "Aucun défaut",

@@ -169,6 +169,23 @@ module.exports = class IthoWpuWifi extends Homey.Device {
   }
 
   /**
+   * Flow action: set the outside temperature with a temporary value.
+   * @param {number} temperature - Base temperature
+   * @param {number} temporaryTemperature - Value used during the duration
+   * @param {number} minutes
+   */
+  async flowSetTemporaryOutsideTemp(temperature, temporaryTemperature, minutes) {
+    try {
+      await this.api.setTemporaryOutsideTemp(temperature, temporaryTemperature, minutes);
+    } catch (error) {
+      if (error.code === 'TEMPORARY_TEMP_FIRMWARE') throw new Error(this.homey.__('errors.temporary_temp_firmware'));
+      if (error.code === 'TEMPORARY_TEMP_API_V2') throw new Error(this.homey.__('errors.temporary_temp_api_v2'));
+      throw error;
+    }
+    await this._updateLastCommandSource();
+  }
+
+  /**
    * Flow action: write a WPU setting.
    * @param {string|{id: string}} setting
    * @param {number} value

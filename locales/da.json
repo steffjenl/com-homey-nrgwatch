@@ -30,7 +30,9 @@
     "kwh_meter_removed": "Denne måler er ikke længere konfigureret på modulet.",
     "kwh_stale": "Ingen nylig aflæsning fra denne måler.",
     "autotemp_firmware": "AutoTemp-rummene kræver firmware 3.4.0 eller nyere på modulet.",
-    "autotemp_other_device": "Modulet er ikke forbundet til en AutoTemp."
+    "autotemp_other_device": "Modulet er ikke forbundet til en AutoTemp.",
+    "temporary_temp_firmware": "En midlertidig udetemperatur kræver firmware 3.4.0-beta2 eller nyere på modulet.",
+    "temporary_temp_api_v2": "En midlertidig udetemperatur kræver REST API v2."
   },
   "wpu_faults": {
     "none": "Ingen fejl",

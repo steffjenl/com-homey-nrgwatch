@@ -220,6 +220,19 @@ Returns `data.ota`:
 
 ---
 
+#### `async setTemporaryOutsideTemp(temp, temporaryTemp, minutes)` → `Promise<boolean>`
+
+`POST /api/v2/wpu/outside_temp` with `{ temp, temporary_temp, valid_until }` — **REST API v2 only**, WPU units, firmware 3.4.0-beta2+. `valid_until` is now + `minutes`, in Unix seconds.
+
+| Param | Type | Constraint |
+|-------|------|-----------|
+| `temp`, `temporaryTemp` | `number` | −100…100 °C, not rounded |
+| `minutes` | `number` | ≥ 1 |
+
+**Throws**: `Error` if a value is out of range or the module refuses; `error.code` `TEMPORARY_TEMP_API_V2` or `TEMPORARY_TEMP_FIRMWARE` (older or unreadable version, nothing sent).
+
+---
+
 #### `async findSettingIndex(setting)` → `Promise<number>`
 
 Looks up the index of a `WPU_SETTINGS` key on the connected unit: `GET /api/v2/settings?index=N` for each candidate index until `data.label` equals the expected label. A found index is cached and re-checked on every call. `setSettings()` clears the cache.

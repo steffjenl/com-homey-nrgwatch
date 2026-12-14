@@ -30,7 +30,9 @@
     "kwh_meter_removed": "Este contador ya no está configurado en el módulo.",
     "kwh_stale": "No hay lecturas recientes de este contador.",
     "autotemp_firmware": "Las habitaciones de AutoTemp requieren el firmware 3.4.0 o posterior en el módulo.",
-    "autotemp_other_device": "El módulo no está conectado a un AutoTemp."
+    "autotemp_other_device": "El módulo no está conectado a un AutoTemp.",
+    "temporary_temp_firmware": "Una temperatura exterior temporal requiere el firmware 3.4.0-beta2 o posterior en el módulo.",
+    "temporary_temp_api_v2": "Una temperatura exterior temporal requiere REST API v2."
   },
   "wpu_faults": {
     "none": "Sin avería",

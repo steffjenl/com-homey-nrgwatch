@@ -30,7 +30,9 @@
     "kwh_meter_removed": "Dieser Zähler ist nicht mehr am Modul eingerichtet.",
     "kwh_stale": "Keine aktuellen Messwerte von diesem Zähler.",
     "autotemp_firmware": "Für die AutoTemp-Räume ist Firmware 3.4.0 oder neuer auf dem Modul erforderlich.",
-    "autotemp_other_device": "Das Modul ist nicht mit einem AutoTemp verbunden."
+    "autotemp_other_device": "Das Modul ist nicht mit einem AutoTemp verbunden.",
+    "temporary_temp_firmware": "Eine vorübergehende Außentemperatur erfordert Firmware 3.4.0-beta2 oder neuer auf dem Modul.",
+    "temporary_temp_api_v2": "Eine vorübergehende Außentemperatur erfordert REST API v2."
   },
   "wpu_faults": {
     "none": "Keine Störung",

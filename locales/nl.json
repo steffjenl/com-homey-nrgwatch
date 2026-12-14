@@ -30,7 +30,9 @@
     "kwh_meter_removed": "Deze meter is niet meer ingesteld op de module.",
     "kwh_stale": "Geen recente meting van deze meter ontvangen.",
     "autotemp_firmware": "Voor de AutoTemp-kamers is firmware 3.4.0 of nieuwer op de module nodig.",
-    "autotemp_other_device": "De module is niet met een AutoTemp verbonden."
+    "autotemp_other_device": "De module is niet met een AutoTemp verbonden.",
+    "temporary_temp_firmware": "Een tijdelijke buitentemperatuur vereist firmware 3.4.0-beta2 of nieuwer op de module.",
+    "temporary_temp_api_v2": "Een tijdelijke buitentemperatuur vereist REST API v2."
   },
   "wpu_faults": {
     "none": "Geen storing",

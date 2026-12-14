@@ -32,7 +32,9 @@
     "kwh_meter_removed": "This meter is no longer configured on the module.",
     "kwh_stale": "No recent reading from this meter.",
     "autotemp_firmware": "AutoTemp rooms require firmware 3.4.0 or newer on the module.",
-    "autotemp_other_device": "The module is not connected to an AutoTemp."
+    "autotemp_other_device": "The module is not connected to an AutoTemp.",
+    "temporary_temp_firmware": "A temporary outside temperature requires firmware 3.4.0-beta2 or newer on the module.",
+    "temporary_temp_api_v2": "A temporary outside temperature requires REST API v2."
   },
   "wpu_faults": {
     "none": "No fault",
