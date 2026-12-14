@@ -28,11 +28,27 @@
     "kwh_disabled": "La lectura de contadores de kWh está desactivada en el módulo, o el módulo no tiene módulo RF.",
     "kwh_no_meters": "No hay contadores de kWh configurados en el módulo. Añádalos primero en la página 'kWh meters' del módulo.",
     "kwh_meter_removed": "Este contador ya no está configurado en el módulo.",
-    "kwh_stale": "No hay lecturas recientes de este contador."
+    "kwh_stale": "No hay lecturas recientes de este contador.",
+    "autotemp_firmware": "Las habitaciones de AutoTemp requieren el firmware 3.4.0 o posterior en el módulo.",
+    "autotemp_other_device": "El módulo no está conectado a un AutoTemp."
   },
   "wpu_faults": {
     "none": "Sin avería",
     "unknown": "Desconocido",
     "code": "Avería __code__"
+  },
+  "autotemp": {
+    "room": "Habitación __letter__",
+    "setpoint": "__room__ temperatura deseada",
+    "valves": "__room__ válvulas",
+    "no_warnings": "Ninguna",
+    "state_none": "Aún sin leer",
+    "state_reading": "Leyendo",
+    "state_ok": "Leída",
+    "state_partial": "Parcial: válvulas instaladas desconocidas",
+    "state_unsupported": "No compatible con este AutoTemp",
+    "state_error": "Error de lectura",
+    "state_firmware": "Requiere firmware 3.4.0",
+    "state_other_device": "Ningún AutoTemp conectado"
   }
 }

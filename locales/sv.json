@@ -28,11 +28,27 @@
     "kwh_disabled": "Avläsning av kWh-mätare är avstängd på modulen, eller så har modulen ingen RF-modul.",
     "kwh_no_meters": "Inga kWh-mätare är konfigurerade på modulen. Lägg först till dem på modulens sida 'kWh meters'.",
     "kwh_meter_removed": "Den här mätaren är inte längre konfigurerad på modulen.",
-    "kwh_stale": "Ingen ny avläsning från den här mätaren."
+    "kwh_stale": "Ingen ny avläsning från den här mätaren.",
+    "autotemp_firmware": "AutoTemp-rummen kräver firmware 3.4.0 eller nyare på modulen.",
+    "autotemp_other_device": "Modulen är inte ansluten till en AutoTemp."
   },
   "wpu_faults": {
     "none": "Inget fel",
     "unknown": "Okänt",
     "code": "Fel __code__"
+  },
+  "autotemp": {
+    "room": "Rum __letter__",
+    "setpoint": "__room__ börvärde",
+    "valves": "__room__ ventiler",
+    "no_warnings": "Inga",
+    "state_none": "Inte avläst än",
+    "state_reading": "Läser av",
+    "state_ok": "Avläst",
+    "state_partial": "Delvis: monterade ventiler okända",
+    "state_unsupported": "Stöds inte av denna AutoTemp",
+    "state_error": "Avläsningen misslyckades",
+    "state_firmware": "Kräver firmware 3.4.0",
+    "state_other_device": "Ingen AutoTemp ansluten"
   }
 }

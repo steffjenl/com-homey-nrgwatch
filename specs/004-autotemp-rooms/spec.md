@@ -23,6 +23,7 @@ A user with an Itho AutoTemp zone controller wants to see in Homey which rooms e
 1. **Given** a module connected to an AutoTemp, **When** the user adds a device, **Then** an AutoTemp device is offered.
 2. **Given** a paired AutoTemp, **When** the room configuration has been read, **Then** the device shows each room with its name or letter.
 3. **Given** a warning such as a valve in two rooms, **When** the user views the device, **Then** the warning is visible.
+4. **Given** the module reads the AutoTemp status, **When** the user views the device, **Then** each room shows its temperature and setpoint, read-only.
 
 ---
 
@@ -54,7 +55,8 @@ After changing the installation the user refreshes the configuration from Homey.
 - **FR-003**: The device MUST show the read state and configuration warnings.
 - **FR-004**: Users MUST be able to request a new read.
 - **FR-005**: The app MUST NOT write anything to the AutoTemp.
-- **FR-006**: All new user-facing texts MUST be available in all app languages.
+- **FR-006**: All new user-facing texts MUST be available in all app languages. Warning texts come from the module and are shown as received (English).
+- **FR-007**: The device MUST show temperature and setpoint per room, read-only, when the status data contains them.
 
 ### Key Entities
 
@@ -72,7 +74,7 @@ After changing the installation the user refreshes the configuration from Homey.
 ## Assumptions
 
 - Requires module firmware 3.4.0 or newer connected to an AutoTemp.
-- The new endpoint only describes configuration. Room temperatures and setpoints are not part of this feature; whether the general status data offers them must be checked before planning.
+- The rooms endpoint only describes configuration. Checked in the firmware: the general status data (`/api/v2/ithostatus`) has `Room 1..12 temp` and `setp`, so they are included read-only (see [research.md](research.md)). This needs Itho status polling on the module (on by default).
 - Renaming rooms from Homey is out of scope.
 - No AutoTemp test hardware is available to the maintainer; a tester is needed.
 - Technical reference for planning: `GET /api/v2/autotemp/rooms`, `POST /api/v2/autotemp/rooms/refresh`.

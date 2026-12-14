@@ -28,11 +28,27 @@
     "kwh_disabled": "Odczyt liczników kWh jest wyłączony w module lub moduł nie ma modułu RF.",
     "kwh_no_meters": "W module nie skonfigurowano liczników kWh. Najpierw dodaj je na stronie 'kWh meters' modułu.",
     "kwh_meter_removed": "Ten licznik nie jest już skonfigurowany w module.",
-    "kwh_stale": "Brak aktualnego odczytu z tego licznika."
+    "kwh_stale": "Brak aktualnego odczytu z tego licznika.",
+    "autotemp_firmware": "Pomieszczenia AutoTemp wymagają firmware 3.4.0 lub nowszego na module.",
+    "autotemp_other_device": "Moduł nie jest podłączony do AutoTemp."
   },
   "wpu_faults": {
     "none": "Brak usterki",
     "unknown": "Nieznany",
     "code": "Usterka __code__"
+  },
+  "autotemp": {
+    "room": "Pomieszczenie __letter__",
+    "setpoint": "__room__ temperatura zadana",
+    "valves": "__room__ zawory",
+    "no_warnings": "Brak",
+    "state_none": "Jeszcze nie odczytano",
+    "state_reading": "Odczytywanie",
+    "state_ok": "Odczytano",
+    "state_partial": "Częściowo: zamontowane zawory nieznane",
+    "state_unsupported": "Nieobsługiwane przez ten AutoTemp",
+    "state_error": "Odczyt nieudany",
+    "state_firmware": "Wymaga firmware 3.4.0",
+    "state_other_device": "Brak podłączonego AutoTemp"
   }
 }

@@ -149,6 +149,22 @@ Starts the timer for 1–255 whole minutes: `{ command: 'timer', duration }` ove
 
 ---
 
+#### `static isAutotemp(deviceInfo)` → `boolean`
+
+True when `getDeviceInfo()` describes an AutoTemp (`itho_mfr` 0, `itho_deviceid` 15 or 48).
+
+#### `async getAutotempRooms()` → `Promise<Object>`
+
+`GET /api/v2/autotemp/rooms` — REST API v2, firmware 3.4.0+. Returns `state` (`none`, `reading`, `ok`, `partial`, `unsupported`, `error`), `stale`, and with `ok`/`partial` also `rooms` and `warnings`.
+
+#### `async refreshAutotempRooms()` → `Promise<boolean>`
+
+`POST /api/v2/autotemp/rooms/refresh`: reads the configuration again, writes nothing. A read that is already running counts as success.
+
+**Throws** (both): `error.code` `AUTOTEMP_FIRMWARE` or `AUTOTEMP_OTHER_DEVICE` when unsupported.
+
+---
+
 #### `async getSpeedInfo()` → `Promise<Object>`
 
 `GET /api/v2/speed` — **REST API v2 only** (throws when `useApiV2` is disabled).

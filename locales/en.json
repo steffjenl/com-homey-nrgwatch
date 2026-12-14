@@ -30,11 +30,27 @@
     "kwh_disabled": "kWh meter polling is switched off on the module, or the module has no RF module.",
     "kwh_no_meters": "No kWh meters are configured on the module. Add them on the module's kWh meters page first.",
     "kwh_meter_removed": "This meter is no longer configured on the module.",
-    "kwh_stale": "No recent reading from this meter."
+    "kwh_stale": "No recent reading from this meter.",
+    "autotemp_firmware": "AutoTemp rooms require firmware 3.4.0 or newer on the module.",
+    "autotemp_other_device": "The module is not connected to an AutoTemp."
   },
   "wpu_faults": {
     "none": "No fault",
     "unknown": "Unknown",
     "code": "Fault __code__"
+  },
+  "autotemp": {
+    "room": "Room __letter__",
+    "setpoint": "__room__ setpoint",
+    "valves": "__room__ valves",
+    "no_warnings": "None",
+    "state_none": "Not read yet",
+    "state_reading": "Reading",
+    "state_ok": "Read",
+    "state_partial": "Partial: fitted valves unknown",
+    "state_unsupported": "Not supported by this AutoTemp",
+    "state_error": "Reading failed",
+    "state_firmware": "Requires firmware 3.4.0",
+    "state_other_device": "No AutoTemp connected"
   }
 }

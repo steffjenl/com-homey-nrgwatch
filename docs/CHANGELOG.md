@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `setTimer()` and flow cards `cve_start_timer` / `wtw_start_timer` (firmware 3.4.0+).
 - WPU faults (firmware 3.4.0+): `getWpuFaults()`, `lib/wpu-faults.js` (60 s poll), capabilities `alarm_generic.wpu_fault` and `measure_string.wpu_fault` (added only when the module has the endpoint), triggers `wpu_fault_detected` / `wpu_faults_cleared`, condition `wpu_fault_active`, store key `wpuFaultCodes`.
 - Driver `itho-kwhmeter-wifi` and `getKwhMeters()` for RF kWh meters (firmware 3.4.0+): `meter_power.e1`–`.e3`, optional `meter_power` for Homey Energy (ADR-004).
+- Driver `itho-autotemp-wifi` (read-only, firmware 3.4.0+) with flow card `autotemp_refresh_rooms`, `getAutotempRooms()` / `refreshAutotempRooms()`; the web client now accepts HTTP 202. Untested on AutoTemp hardware.
 
 ### Changed
 - Engineering documentation moved from `specs/` to `docs/`; `specs/` is now reserved for Spec Kit feature specs.

@@ -1,0 +1,21 @@
+{
+  "actions": [
+    {
+      "id": "autotemp_refresh_rooms",
+      "title": {
+        "en": "Read the room configuration again",
+        "nl": "Lees de kamerconfiguratie opnieuw uit",
+        "de": "Raumkonfiguration neu auslesen",
+        "fr": "Relire la configuration des pièces",
+        "it": "Rileggi la configurazione delle stanze",
+        "sv": "Läs av rumskonfigurationen igen",
+        "no": "Les av romkonfigurasjonen på nytt",
+        "es": "Volver a leer la configuración de habitaciones",
+        "da": "Aflæs rumkonfigurationen igen",
+        "ru": "Прочитать конфигурацию комнат заново",
+        "pl": "Odczytaj ponownie konfigurację pomieszczeń",
+        "ko": "방 구성 다시 읽기"
+      }
+    }
+  ]
+}

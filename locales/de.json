@@ -28,11 +28,27 @@
     "kwh_disabled": "Die Abfrage der kWh-Zähler ist am Modul ausgeschaltet, oder das Modul hat kein RF-Modul.",
     "kwh_no_meters": "Am Modul sind keine kWh-Zähler eingerichtet. Fügen Sie sie zuerst auf der Seite 'kWh meters' des Moduls hinzu.",
     "kwh_meter_removed": "Dieser Zähler ist nicht mehr am Modul eingerichtet.",
-    "kwh_stale": "Keine aktuellen Messwerte von diesem Zähler."
+    "kwh_stale": "Keine aktuellen Messwerte von diesem Zähler.",
+    "autotemp_firmware": "Für die AutoTemp-Räume ist Firmware 3.4.0 oder neuer auf dem Modul erforderlich.",
+    "autotemp_other_device": "Das Modul ist nicht mit einem AutoTemp verbunden."
   },
   "wpu_faults": {
     "none": "Keine Störung",
     "unknown": "Unbekannt",
     "code": "Störung __code__"
+  },
+  "autotemp": {
+    "room": "Raum __letter__",
+    "setpoint": "__room__ Solltemperatur",
+    "valves": "__room__ Ventile",
+    "no_warnings": "Keine",
+    "state_none": "Noch nicht ausgelesen",
+    "state_reading": "Wird ausgelesen",
+    "state_ok": "Ausgelesen",
+    "state_partial": "Teilweise: verbaute Ventile unbekannt",
+    "state_unsupported": "Von diesem AutoTemp nicht unterstützt",
+    "state_error": "Auslesen fehlgeschlagen",
+    "state_firmware": "Firmware 3.4.0 erforderlich",
+    "state_other_device": "Kein AutoTemp verbunden"
   }
 }

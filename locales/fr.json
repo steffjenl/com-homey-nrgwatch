@@ -28,11 +28,27 @@
     "kwh_disabled": "La lecture des compteurs kWh est désactivée sur le module, ou le module n'a pas de module RF.",
     "kwh_no_meters": "Aucun compteur kWh n'est configuré sur le module. Ajoutez-les d'abord sur la page « kWh meters » du module.",
     "kwh_meter_removed": "Ce compteur n'est plus configuré sur le module.",
-    "kwh_stale": "Aucun relevé récent de ce compteur."
+    "kwh_stale": "Aucun relevé récent de ce compteur.",
+    "autotemp_firmware": "Les pièces AutoTemp nécessitent le firmware 3.4.0 ou plus récent sur le module.",
+    "autotemp_other_device": "Le module n’est pas connecté à un AutoTemp."
   },
   "wpu_faults": {
     "none": "Aucun défaut",
     "unknown": "Inconnu",
     "code": "Défaut __code__"
+  },
+  "autotemp": {
+    "room": "Pièce __letter__",
+    "setpoint": "__room__ consigne",
+    "valves": "__room__ vannes",
+    "no_warnings": "Aucun",
+    "state_none": "Pas encore lu",
+    "state_reading": "Lecture en cours",
+    "state_ok": "Lue",
+    "state_partial": "Partielle : vannes installées inconnues",
+    "state_unsupported": "Non pris en charge par cet AutoTemp",
+    "state_error": "Échec de la lecture",
+    "state_firmware": "Firmware 3.4.0 requis",
+    "state_other_device": "Aucun AutoTemp connecté"
   }
 }

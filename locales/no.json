@@ -28,11 +28,27 @@
     "kwh_disabled": "Avlesing av kWh-målere er slått av på modulen, eller modulen har ingen RF-modul.",
     "kwh_no_meters": "Ingen kWh-målere er konfigurert på modulen. Legg dem først til på modulens side 'kWh meters'.",
     "kwh_meter_removed": "Denne måleren er ikke lenger konfigurert på modulen.",
-    "kwh_stale": "Ingen nylig avlesning fra denne måleren."
+    "kwh_stale": "Ingen nylig avlesning fra denne måleren.",
+    "autotemp_firmware": "AutoTemp-rommene krever firmware 3.4.0 eller nyere på modulen.",
+    "autotemp_other_device": "Modulen er ikke koblet til en AutoTemp."
   },
   "wpu_faults": {
     "none": "Ingen feil",
     "unknown": "Ukjent",
     "code": "Feil __code__"
+  },
+  "autotemp": {
+    "room": "Rom __letter__",
+    "setpoint": "__room__ settpunkt",
+    "valves": "__room__ ventiler",
+    "no_warnings": "Ingen",
+    "state_none": "Ikke lest av ennå",
+    "state_reading": "Leser av",
+    "state_ok": "Lest av",
+    "state_partial": "Delvis: monterte ventiler ukjent",
+    "state_unsupported": "Støttes ikke av denne AutoTemp",
+    "state_error": "Avlesing mislyktes",
+    "state_firmware": "Krever firmware 3.4.0",
+    "state_other_device": "Ingen AutoTemp tilkoblet"
   }
 }

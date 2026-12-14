@@ -1,0 +1,189 @@
+[
+  {
+    "type": "text",
+    "label": {
+      "en": "IP Address or Hostname",
+      "nl": "IP Adres of Hostnaam",
+      "da": "IP-adresse eller værtsnavn",
+      "de": "IP-Adresse oder Hostname",
+      "es": "Dirección IP o nombre de host",
+      "fr": "Adresse IP ou nom d'hôte",
+      "it": "Indirizzo IP o nome host",
+      "ko": "IP 주소 또는 호스트명",
+      "no": "IP-adresse eller vertsnavn",
+      "pl": "Adres IP lub nazwa hosta",
+      "ru": "IP-адрес или имя хоста",
+      "sv": "IP-adress eller värdnamn"
+    },
+    "id": "host",
+    "placeholder": {
+      "en": "http://nrg.local",
+      "nl": "http://nrg.local",
+      "da": "http://nrg.local",
+      "de": "http://nrg.local",
+      "es": "http://nrg.local",
+      "fr": "http://nrg.local",
+      "it": "http://nrg.local",
+      "ko": "http://nrg.local",
+      "no": "http://nrg.local",
+      "pl": "http://nrg.local",
+      "ru": "http://nrg.local",
+      "sv": "http://nrg.local"
+    }
+  },
+  {
+    "type": "group",
+    "label": {
+      "en": "Authentication",
+      "nl": "Authenticatie",
+      "da": "Godkendelse",
+      "de": "Authentifizierung",
+      "es": "Autenticación",
+      "fr": "Authentification",
+      "it": "Autenticazione",
+      "ko": "인증",
+      "no": "Autentisering",
+      "pl": "Uwierzytelnianie",
+      "ru": "Аутентификация",
+      "sv": "Autentisering"
+    },
+    "children": [
+      {
+        "id": "isAuthenticated",
+        "type": "checkbox",
+        "value": false,
+        "label": {
+          "en": "Does the API require authentication?",
+          "nl": "Heeft de API authenticatie nodig?",
+          "da": "Kræver API'en godkendelse?",
+          "de": "Benötigt die API eine Authentifizierung?",
+          "es": "¿La API requiere autenticación?",
+          "fr": "L'API nécessite-t-elle une authentification ?",
+          "it": "L'API richiede autenticazione?",
+          "ko": "API에 인증이 필요합니까?",
+          "no": "Krever API-autentisering?",
+          "pl": "Czy API wymaga uwierzytelnienia?",
+          "ru": "Требуется ли аутентификация для API?",
+          "sv": "Kräver API:et autentisering?"
+        },
+        "hint": {
+          "en": "Enable this only when authentication is enabled on the device.",
+          "nl": "Schakel dit in alleen wanneer authenticatie is ingeschakeld op het apparaat.",
+          "da": "Aktivér kun dette, når godkendelse er aktiveret på enheden.",
+          "de": "Aktivieren Sie dies nur, wenn die Authentifizierung auf dem Gerät aktiviert ist.",
+          "es": "Actívelo solo cuando la autenticación esté habilitada en el dispositivo.",
+          "fr": "Activez ceci uniquement lorsque l'authentification est activée sur l'appareil.",
+          "it": "Abilita solo quando l'autenticazione è attivata sul dispositivo.",
+          "ko": "장치에서 인증이 활성화된 경우에만 활성화하세요.",
+          "no": "Aktiver kun dette når autentisering er aktivert på enheten.",
+          "pl": "Włącz tylko wtedy, gdy uwierzytelnianie jest włączone na urządzeniu.",
+          "ru": "Включайте это только если на устройстве включена аутентификация.",
+          "sv": "Aktivera detta endast när autentisering är aktiverat på enheten."
+        }
+      },
+      {
+        "type": "text",
+        "label": {
+          "en": "Username",
+          "nl": "Gebruikersnaam",
+          "da": "Brugernavn",
+          "de": "Benutzername",
+          "es": "Nombre de usuario",
+          "fr": "Nom d'utilisateur",
+          "it": "Nome utente",
+          "ko": "사용자 이름",
+          "no": "Brukernavn",
+          "pl": "Nazwa użytkownika",
+          "ru": "Имя пользователя",
+          "sv": "Användarnamn"
+        },
+        "id": "username",
+        "placeholder": {
+          "en": "your-username",
+          "nl": "jouw-gebruikersnaam",
+          "da": "dit-brugernavn",
+          "de": "Ihr-Benutzername",
+          "es": "tu-nombredeusuario",
+          "fr": "votre-nomutilisateur",
+          "it": "tuo-nomeutente",
+          "ko": "사용자이름",
+          "no": "ditt-brukernavn",
+          "pl": "twoja-nazwa-uzytkownika",
+          "ru": "ваше-имя-пользователя",
+          "sv": "ditt-användarnamn"
+        }
+      },
+      {
+        "type": "password",
+        "label": {
+          "en": "Password",
+          "nl": "Wachtwoord",
+          "da": "Adgangskode",
+          "de": "Passwort",
+          "es": "Contraseña",
+          "fr": "Mot de passe",
+          "it": "Password",
+          "ko": "비밀번호",
+          "no": "Passord",
+          "pl": "Hasło",
+          "ru": "Пароль",
+          "sv": "Lösenord"
+        },
+        "id": "password",
+        "placeholder": {
+          "en": "your-password",
+          "nl": "jouw-wachtwoord",
+          "da": "din-adgangskode",
+          "de": "Ihr-Passwort",
+          "es": "tu-contraseña",
+          "fr": "votre-motdepasse",
+          "it": "tua-password",
+          "ko": "비밀번호",
+          "no": "ditt-passord",
+          "pl": "twoje-haslo",
+          "ru": "ваш-пароль",
+          "sv": "ditt-lösenord"
+        }
+      }
+    ]
+  },
+  {
+    "type": "group",
+    "label": {
+      "en": "Device Options",
+      "nl": "Apparaat Opties",
+      "da": "Enhedsindstillinger",
+      "de": "Geräteoptionen",
+      "es": "Opciones de dispositivo",
+      "fr": "Options de l'appareil",
+      "it": "Opzioni dispositivo",
+      "ko": "장치 옵션",
+      "no": "Enhetsalternativer",
+      "pl": "Opcje urządzenia",
+      "ru": "Параметры устройства",
+      "sv": "Enhetsalternativ"
+    },
+    "children": [
+      {
+        "id": "refreshInterval",
+        "type": "number",
+        "value": 30,
+        "min": 10,
+        "label": {
+          "en": "Refresh Interval (seconds)",
+          "nl": "Verversingsinterval (seconden)",
+          "da": "Opdateringsinterval (sekunder)",
+          "de": "Aktualisierungsintervall (Sekunden)",
+          "es": "Intervalo de actualización (segundos)",
+          "fr": "Intervalle de rafraîchissement (secondes)",
+          "it": "Intervallo di aggiornamento (secondi)",
+          "ko": "새로고침 간격(초)",
+          "no": "Oppdateringsintervall (sekunder)",
+          "pl": "Interwał odświeżania (sekundy)",
+          "ru": "Интервал обновления (секунды)",
+          "sv": "Uppdateringsintervall (sekunder)"
+        }
+      }
+    ]
+  }
+]
