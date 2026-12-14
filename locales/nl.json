@@ -15,14 +15,20 @@
     "enableVirtualRemote_desc": "Gebruik een virtuele afstandsbediening via I2C. Laat uitgeschakeld voor apparaten die alleen RF ondersteunen.",
     "virtualRemoteType": "Type virtuele afstandsbediening",
     "virtualRemoteIndex": "Index virtuele afstandsbediening",
-    "refreshInterval": "Verversinterval (seconden)"
+    "refreshInterval": "Verversinterval (seconden)",
+    "kwhMeter": "kWh-meter"
   },
   "errors": {
     "device_unreachable": "Apparaat is niet bereikbaar. Controleer het IP-adres en de netwerkverbinding.",
     "api_v2_required": "Boostmodus vereist REST API v2 (firmware 3.0.0 of nieuwer).",
     "timer_firmware": "De timer vereist firmware 3.4.0 of nieuwer op de module.",
     "timer_api_v2": "De timer vereist REST API v2.",
-    "wpu_fault_unknown": "De storingsstatus van de warmtepomp is onbekend. Hiervoor is modulefirmware 3.4.0 of nieuwer en REST API v2 nodig."
+    "wpu_fault_unknown": "De storingsstatus van de warmtepomp is onbekend. Hiervoor is modulefirmware 3.4.0 of nieuwer en REST API v2 nodig.",
+    "kwh_unsupported": "Voor RF-kWh-meters is firmware 3.4.0 of nieuwer op de module nodig.",
+    "kwh_disabled": "Het uitlezen van kWh-meters staat uit op de module, of de module heeft geen RF-module.",
+    "kwh_no_meters": "Op de module zijn geen kWh-meters ingesteld. Voeg ze eerst toe op de pagina 'kWh meters' van de module.",
+    "kwh_meter_removed": "Deze meter is niet meer ingesteld op de module.",
+    "kwh_stale": "Geen recente meting van deze meter ontvangen."
   },
   "wpu_faults": {
     "none": "Geen storing",

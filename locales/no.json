@@ -15,14 +15,20 @@
     "enableVirtualRemote_desc": "Bruk en virtuell fjernkontroll via I2C. La den være deaktivert for enheter som bare bruker RF.",
     "virtualRemoteType": "Type virtuell fjernkontroll",
     "virtualRemoteIndex": "Indeks for virtuell fjernkontroll",
-    "refreshInterval": "Oppdateringsintervall (sekunder)"
+    "refreshInterval": "Oppdateringsintervall (sekunder)",
+    "kwhMeter": "kWh-måler"
   },
   "errors": {
     "device_unreachable": "Enheten er ikke tilgjengelig. Kontroller IP-adressen og nettverkstilkoblingen.",
     "api_v2_required": "Boost-modus krever REST API v2 (fastvare 3.0.0 eller nyere).",
     "timer_firmware": "Timeren krever firmware 3.4.0 eller nyere på modulen.",
     "timer_api_v2": "Timeren krever REST API v2.",
-    "wpu_fault_unknown": "Feilstatusen til varmepumpen er ukjent. Dette krever fastvare 3.4.0 eller nyere på modulen og REST API v2."
+    "wpu_fault_unknown": "Feilstatusen til varmepumpen er ukjent. Dette krever fastvare 3.4.0 eller nyere på modulen og REST API v2.",
+    "kwh_unsupported": "RF-kWh-målere krever firmware 3.4.0 eller nyere på modulen.",
+    "kwh_disabled": "Avlesing av kWh-målere er slått av på modulen, eller modulen har ingen RF-modul.",
+    "kwh_no_meters": "Ingen kWh-målere er konfigurert på modulen. Legg dem først til på modulens side 'kWh meters'.",
+    "kwh_meter_removed": "Denne måleren er ikke lenger konfigurert på modulen.",
+    "kwh_stale": "Ingen nylig avlesning fra denne måleren."
   },
   "wpu_faults": {
     "none": "Ingen feil",

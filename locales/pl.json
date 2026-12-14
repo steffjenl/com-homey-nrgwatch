@@ -15,14 +15,20 @@
     "enableVirtualRemote_desc": "Użyj wirtualnego pilota podłączonego przez I2C. Pozostaw wyłączone dla urządzeń obsługujących tylko RF.",
     "virtualRemoteType": "Typ wirtualnego pilota",
     "virtualRemoteIndex": "Indeks wirtualnego pilota",
-    "refreshInterval": "Interwał odświeżania (sekundy)"
+    "refreshInterval": "Interwał odświeżania (sekundy)",
+    "kwhMeter": "Licznik kWh"
   },
   "errors": {
     "device_unreachable": "Urządzenie jest niedostępne. Sprawdź adres IP i połączenie sieciowe.",
     "api_v2_required": "Tryb boost wymaga REST API v2 (firmware 3.0.0 lub nowszy).",
     "timer_firmware": "Timer wymaga oprogramowania modułu 3.4.0 lub nowszego.",
     "timer_api_v2": "Timer wymaga REST API v2.",
-    "wpu_fault_unknown": "Stan usterek pompy ciepła jest nieznany. Wymagane jest oprogramowanie modułu 3.4.0 lub nowsze oraz REST API v2."
+    "wpu_fault_unknown": "Stan usterek pompy ciepła jest nieznany. Wymagane jest oprogramowanie modułu 3.4.0 lub nowsze oraz REST API v2.",
+    "kwh_unsupported": "Liczniki kWh RF wymagają oprogramowania układowego 3.4.0 lub nowszego w module.",
+    "kwh_disabled": "Odczyt liczników kWh jest wyłączony w module lub moduł nie ma modułu RF.",
+    "kwh_no_meters": "W module nie skonfigurowano liczników kWh. Najpierw dodaj je na stronie 'kWh meters' modułu.",
+    "kwh_meter_removed": "Ten licznik nie jest już skonfigurowany w module.",
+    "kwh_stale": "Brak aktualnego odczytu z tego licznika."
   },
   "wpu_faults": {
     "none": "Brak usterki",

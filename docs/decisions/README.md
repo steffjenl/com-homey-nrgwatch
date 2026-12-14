@@ -18,6 +18,7 @@ ADR index for the NRGWatch Homey app. All decisions that affect the architecture
 | [ADR-001](ADR-001-connection-strategy.md) | 2026-03-20 | Connection Strategy: Polling vs WebSocket | Proposed |
 | [ADR-002](ADR-002-error-handling.md) | 2026-03-20 | Error Handling & Retry Policy | Proposed |
 | [ADR-003](ADR-003-capability-registration.md) | 2026-03-20 | Capability Registration: Static vs Dynamic | Proposed |
+| [ADR-004](ADR-004-kwh-meter-registers.md) | 2026-12-13 | RF kWh meter registers and Homey Energy | Accepted |
 
 ---
 

@@ -15,14 +15,20 @@
     "enableVirtualRemote_desc": "Usa un telecomando virtuale collegato tramite I2C. Lascia disabilitato per le unità solo RF.",
     "virtualRemoteType": "Tipo di telecomando virtuale",
     "virtualRemoteIndex": "Indice del telecomando virtuale",
-    "refreshInterval": "Intervallo di aggiornamento (secondi)"
+    "refreshInterval": "Intervallo di aggiornamento (secondi)",
+    "kwhMeter": "Contatore kWh"
   },
   "errors": {
     "device_unreachable": "Il dispositivo non è raggiungibile. Controllare l'indirizzo IP e la connessione di rete.",
     "api_v2_required": "La modalità boost richiede l'API REST v2 (firmware 3.0.0 o successivo).",
     "timer_firmware": "Il timer richiede il firmware 3.4.0 o successivo sul modulo.",
     "timer_api_v2": "Il timer richiede l’API REST v2.",
-    "wpu_fault_unknown": "Lo stato di guasto della pompa di calore è sconosciuto. Servono il firmware 3.4.0 o successivo sul modulo e REST API v2."
+    "wpu_fault_unknown": "Lo stato di guasto della pompa di calore è sconosciuto. Servono il firmware 3.4.0 o successivo sul modulo e REST API v2.",
+    "kwh_unsupported": "I contatori kWh RF richiedono il firmware 3.4.0 o successivo sul modulo.",
+    "kwh_disabled": "La lettura dei contatori kWh è disattivata sul modulo, oppure il modulo non ha un modulo RF.",
+    "kwh_no_meters": "Nessun contatore kWh configurato sul modulo. Aggiungili prima nella pagina 'kWh meters' del modulo.",
+    "kwh_meter_removed": "Questo contatore non è più configurato sul modulo.",
+    "kwh_stale": "Nessuna lettura recente da questo contatore."
   },
   "wpu_faults": {
     "none": "Nessun guasto",

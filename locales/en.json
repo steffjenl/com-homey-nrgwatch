@@ -17,14 +17,20 @@
     "virtualRemoteIndex": "Virtual Remote Index",
     "refreshInterval": "Refresh Interval (seconds)",
     "rfDeviceType": "RF Device Type",
-    "rfDeviceIndex": "RF Device Index"
+    "rfDeviceIndex": "RF Device Index",
+    "kwhMeter": "kWh meter"
   },
   "errors": {
     "device_unreachable": "Device is not reachable. Check the IP address and network connection.",
     "api_v2_required": "Boost mode requires REST API v2 (firmware 3.0.0 or newer).",
     "timer_firmware": "The timer requires firmware 3.4.0 or newer on the module.",
     "timer_api_v2": "The timer requires REST API v2.",
-    "wpu_fault_unknown": "The heat pump fault state is unknown. This needs module firmware 3.4.0 or newer and REST API v2."
+    "wpu_fault_unknown": "The heat pump fault state is unknown. This needs module firmware 3.4.0 or newer and REST API v2.",
+    "kwh_unsupported": "RF kWh meters require firmware 3.4.0 or newer on the module.",
+    "kwh_disabled": "kWh meter polling is switched off on the module, or the module has no RF module.",
+    "kwh_no_meters": "No kWh meters are configured on the module. Add them on the module's kWh meters page first.",
+    "kwh_meter_removed": "This meter is no longer configured on the module.",
+    "kwh_stale": "No recent reading from this meter."
   },
   "wpu_faults": {
     "none": "No fault",

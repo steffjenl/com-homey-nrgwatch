@@ -4212,6 +4212,519 @@
     },
     {
       "name": {
+        "en": "NRG.Watch RF kWh Meter",
+        "nl": "NRG.Watch RF-kWh-meter",
+        "da": "NRG.Watch RF-kWh-måler",
+        "de": "NRG.Watch RF-kWh-Zähler",
+        "es": "NRG.Watch contador de kWh RF",
+        "fr": "NRG.Watch compteur kWh RF",
+        "it": "NRG.Watch contatore kWh RF",
+        "ko": "NRG.Watch RF kWh 계량기",
+        "no": "NRG.Watch RF-kWh-måler",
+        "pl": "NRG.Watch licznik kWh RF",
+        "ru": "NRG.Watch RF-счётчик кВт⋅ч",
+        "sv": "NRG.Watch RF-kWh-mätare"
+      },
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "lan"
+      ],
+      "class": "sensor",
+      "capabilities": [
+        "meter_power.e1",
+        "meter_power.e2",
+        "meter_power.e3"
+      ],
+      "capabilitiesOptions": {
+        "meter_power.e1": {
+          "title": {
+            "en": "Register 1",
+            "nl": "Register 1",
+            "da": "Register 1",
+            "de": "Register 1",
+            "es": "Registro 1",
+            "fr": "Registre 1",
+            "it": "Registro 1",
+            "ko": "레지스터 1",
+            "no": "Register 1",
+            "pl": "Rejestr 1",
+            "ru": "Регистр 1",
+            "sv": "Register 1"
+          }
+        },
+        "meter_power.e2": {
+          "title": {
+            "en": "Register 2",
+            "nl": "Register 2",
+            "da": "Register 2",
+            "de": "Register 2",
+            "es": "Registro 2",
+            "fr": "Registre 2",
+            "it": "Registro 2",
+            "ko": "레지스터 2",
+            "no": "Register 2",
+            "pl": "Rejestr 2",
+            "ru": "Регистр 2",
+            "sv": "Register 2"
+          }
+        },
+        "meter_power.e3": {
+          "title": {
+            "en": "Register 3",
+            "nl": "Register 3",
+            "da": "Register 3",
+            "de": "Register 3",
+            "es": "Registro 3",
+            "fr": "Registre 3",
+            "it": "Registro 3",
+            "ko": "레지스터 3",
+            "no": "Register 3",
+            "pl": "Rejestr 3",
+            "ru": "Регистр 3",
+            "sv": "Register 3"
+          }
+        }
+      },
+      "pair": [
+        {
+          "id": "loading",
+          "template": "loading"
+        },
+        {
+          "id": "set_ip"
+        },
+        {
+          "id": "set_settings"
+        },
+        {
+          "id": "list_devices",
+          "template": "list_devices",
+          "navigation": {
+            "next": "add_devices"
+          }
+        },
+        {
+          "id": "add_devices",
+          "template": "add_devices"
+        },
+        {
+          "id": "done",
+          "template": "done"
+        }
+      ],
+      "images": {
+        "small": "/drivers/itho-kwhmeter-wifi/assets/images/small.png",
+        "large": "/drivers/itho-kwhmeter-wifi/assets/images/large.png",
+        "xlarge": "/drivers/itho-kwhmeter-wifi/assets/images/xlarge.png"
+      },
+      "id": "itho-kwhmeter-wifi",
+      "settings": [
+        {
+          "type": "text",
+          "label": {
+            "en": "IP Address or Hostname",
+            "nl": "IP Adres of Hostnaam",
+            "da": "IP-adresse eller værtsnavn",
+            "de": "IP-Adresse oder Hostname",
+            "es": "Dirección IP o nombre de host",
+            "fr": "Adresse IP ou nom d'hôte",
+            "it": "Indirizzo IP o nome host",
+            "ko": "IP 주소 또는 호스트명",
+            "no": "IP-adresse eller vertsnavn",
+            "pl": "Adres IP lub nazwa hosta",
+            "ru": "IP-адрес или имя хоста",
+            "sv": "IP-adress eller värdnamn"
+          },
+          "id": "host",
+          "placeholder": {
+            "en": "http://nrg.local",
+            "nl": "http://nrg.local",
+            "da": "http://nrg.local",
+            "de": "http://nrg.local",
+            "es": "http://nrg.local",
+            "fr": "http://nrg.local",
+            "it": "http://nrg.local",
+            "ko": "http://nrg.local",
+            "no": "http://nrg.local",
+            "pl": "http://nrg.local",
+            "ru": "http://nrg.local",
+            "sv": "http://nrg.local"
+          }
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "Authentication",
+            "nl": "Authenticatie",
+            "da": "Godkendelse",
+            "de": "Authentifizierung",
+            "es": "Autenticación",
+            "fr": "Authentification",
+            "it": "Autenticazione",
+            "ko": "인증",
+            "no": "Autentisering",
+            "pl": "Uwierzytelnianie",
+            "ru": "Аутентификация",
+            "sv": "Autentisering"
+          },
+          "children": [
+            {
+              "id": "isAuthenticated",
+              "type": "checkbox",
+              "value": false,
+              "label": {
+                "en": "Does the API require authentication?",
+                "nl": "Heeft de API authenticatie nodig?",
+                "da": "Kræver API'en godkendelse?",
+                "de": "Benötigt die API eine Authentifizierung?",
+                "es": "¿La API requiere autenticación?",
+                "fr": "L'API nécessite-t-elle une authentification ?",
+                "it": "L'API richiede autenticazione?",
+                "ko": "API에 인증이 필요합니까?",
+                "no": "Krever API-autentisering?",
+                "pl": "Czy API wymaga uwierzytelnienia?",
+                "ru": "Требуется ли аутентификация для API?",
+                "sv": "Kräver API:et autentisering?"
+              },
+              "hint": {
+                "en": "Enable this only when authentication is enabled on the device.",
+                "nl": "Schakel dit in alleen wanneer authenticatie is ingeschakeld op het apparaat.",
+                "da": "Aktivér kun dette, når godkendelse er aktiveret på enheden.",
+                "de": "Aktivieren Sie dies nur, wenn die Authentifizierung auf dem Gerät aktiviert ist.",
+                "es": "Actívelo solo cuando la autenticación esté habilitada en el dispositivo.",
+                "fr": "Activez ceci uniquement lorsque l'authentification est activée sur l'appareil.",
+                "it": "Abilita solo quando l'autenticazione è attivata sul dispositivo.",
+                "ko": "장치에서 인증이 활성화된 경우에만 활성화하세요.",
+                "no": "Aktiver kun dette når autentisering er aktivert på enheten.",
+                "pl": "Włącz tylko wtedy, gdy uwierzytelnianie jest włączone na urządzeniu.",
+                "ru": "Включайте это только если на устройстве включена аутентификация.",
+                "sv": "Aktivera detta endast när autentisering är aktiverat på enheten."
+              }
+            },
+            {
+              "type": "text",
+              "label": {
+                "en": "Username",
+                "nl": "Gebruikersnaam",
+                "da": "Brugernavn",
+                "de": "Benutzername",
+                "es": "Nombre de usuario",
+                "fr": "Nom d'utilisateur",
+                "it": "Nome utente",
+                "ko": "사용자 이름",
+                "no": "Brukernavn",
+                "pl": "Nazwa użytkownika",
+                "ru": "Имя пользователя",
+                "sv": "Användarnamn"
+              },
+              "id": "username",
+              "placeholder": {
+                "en": "your-username",
+                "nl": "jouw-gebruikersnaam",
+                "da": "dit-brugernavn",
+                "de": "Ihr-Benutzername",
+                "es": "tu-nombredeusuario",
+                "fr": "votre-nomutilisateur",
+                "it": "tuo-nomeutente",
+                "ko": "사용자이름",
+                "no": "ditt-brukernavn",
+                "pl": "twoja-nazwa-uzytkownika",
+                "ru": "ваше-имя-пользователя",
+                "sv": "ditt-användarnamn"
+              }
+            },
+            {
+              "type": "password",
+              "label": {
+                "en": "Password",
+                "nl": "Wachtwoord",
+                "da": "Adgangskode",
+                "de": "Passwort",
+                "es": "Contraseña",
+                "fr": "Mot de passe",
+                "it": "Password",
+                "ko": "비밀번호",
+                "no": "Passord",
+                "pl": "Hasło",
+                "ru": "Пароль",
+                "sv": "Lösenord"
+              },
+              "id": "password",
+              "placeholder": {
+                "en": "your-password",
+                "nl": "jouw-wachtwoord",
+                "da": "din-adgangskode",
+                "de": "Ihr-Passwort",
+                "es": "tu-contraseña",
+                "fr": "votre-motdepasse",
+                "it": "tua-password",
+                "ko": "비밀번호",
+                "no": "ditt-passord",
+                "pl": "twoje-haslo",
+                "ru": "ваш-пароль",
+                "sv": "ditt-lösenord"
+              }
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "Device Options",
+            "nl": "Apparaat Opties",
+            "da": "Enhedsindstillinger",
+            "de": "Geräteoptionen",
+            "es": "Opciones de dispositivo",
+            "fr": "Options de l'appareil",
+            "it": "Opzioni dispositivo",
+            "ko": "장치 옵션",
+            "no": "Enhetsalternativer",
+            "pl": "Opcje urządzenia",
+            "ru": "Параметры устройства",
+            "sv": "Enhetsalternativ"
+          },
+          "children": [
+            {
+              "id": "refreshInterval",
+              "type": "number",
+              "value": 60,
+              "label": {
+                "en": "Refresh Interval (seconds)",
+                "nl": "Verversingsinterval (seconden)",
+                "da": "Opdateringsinterval (sekunder)",
+                "de": "Aktualisierungsintervall (Sekunden)",
+                "es": "Intervalo de actualización (segundos)",
+                "fr": "Intervalle de rafraîchissement (secondes)",
+                "it": "Intervallo di aggiornamento (secondi)",
+                "ko": "새로고침 간격(초)",
+                "no": "Oppdateringsintervall (sekunder)",
+                "pl": "Interwał odświeżania (sekundy)",
+                "ru": "Интервал обновления (секунды)",
+                "sv": "Uppdateringsintervall (sekunder)"
+              },
+              "attr": {
+                "min": 10,
+                "max": 3600
+              }
+            },
+            {
+              "id": "meterId",
+              "type": "label",
+              "value": "",
+              "label": {
+                "en": "RF meter id",
+                "nl": "RF-meter-id",
+                "da": "RF-måler-id",
+                "de": "RF-Zähler-ID",
+                "es": "ID del contador RF",
+                "fr": "ID du compteur RF",
+                "it": "ID contatore RF",
+                "ko": "RF 계량기 ID",
+                "no": "RF-måler-ID",
+                "pl": "ID licznika RF",
+                "ru": "RF-идентификатор счётчика",
+                "sv": "RF-mätarens id"
+              }
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "Homey Energy",
+            "nl": "Homey Energy",
+            "da": "Homey Energy",
+            "de": "Homey Energy",
+            "es": "Homey Energy",
+            "fr": "Homey Energy",
+            "it": "Homey Energy",
+            "ko": "Homey Energy",
+            "no": "Homey Energy",
+            "pl": "Homey Energy",
+            "ru": "Homey Energy",
+            "sv": "Homey Energy"
+          },
+          "children": [
+            {
+              "id": "energyUse",
+              "type": "dropdown",
+              "value": "none",
+              "label": {
+                "en": "Count in Homey Energy",
+                "nl": "Meetellen in Homey Energy",
+                "da": "Medtag i Homey Energy",
+                "de": "In Homey Energy erfassen",
+                "es": "Contar en Homey Energy",
+                "fr": "Compter dans Homey Energy",
+                "it": "Conteggia in Homey Energy",
+                "ko": "Homey Energy에 반영",
+                "no": "Ta med i Homey Energy",
+                "pl": "Uwzględniaj w Homey Energy",
+                "ru": "Учитывать в Homey Energy",
+                "sv": "Räkna med i Homey Energy"
+              },
+              "hint": {
+                "en": "The meaning of the registers E1, E2 and E3 is not documented. Compare them with the module's page or your supplier's portal before choosing.",
+                "nl": "De betekenis van de registers E1, E2 en E3 is niet gedocumenteerd. Vergelijk ze eerst met de pagina van de module of het portaal van uw leverancier.",
+                "da": "Betydningen af registrene E1, E2 og E3 er ikke dokumenteret. Sammenlign dem med modulets side eller din leverandørs portal, før du vælger.",
+                "de": "Die Bedeutung der Register E1, E2 und E3 ist nicht dokumentiert. Vergleichen Sie sie vor der Auswahl mit der Seite des Moduls oder dem Portal Ihres Anbieters.",
+                "es": "El significado de los registros E1, E2 y E3 no está documentado. Compárelos con la página del módulo o el portal de su proveedor antes de elegir.",
+                "fr": "La signification des registres E1, E2 et E3 n'est pas documentée. Comparez-les avec la page du module ou le portail de votre fournisseur avant de choisir.",
+                "it": "Il significato dei registri E1, E2 ed E3 non è documentato. Confrontali con la pagina del modulo o il portale del fornitore prima di scegliere.",
+                "ko": "레지스터 E1, E2, E3의 의미는 문서화되어 있지 않습니다. 선택하기 전에 모듈 페이지나 공급업체 포털과 비교하세요.",
+                "no": "Betydningen av registrene E1, E2 og E3 er ikke dokumentert. Sammenlign dem med modulens side eller leverandørens portal før du velger.",
+                "pl": "Znaczenie rejestrów E1, E2 i E3 nie jest udokumentowane. Przed wyborem porównaj je ze stroną modułu lub portalem dostawcy.",
+                "ru": "Назначение регистров E1, E2 и E3 не документировано. Перед выбором сравните их со страницей модуля или порталом поставщика.",
+                "sv": "Betydelsen av registren E1, E2 och E3 är inte dokumenterad. Jämför dem med modulens sida eller leverantörens portal innan du väljer."
+              },
+              "values": [
+                {
+                  "id": "none",
+                  "label": {
+                    "en": "Not counted",
+                    "nl": "Niet meetellen",
+                    "da": "Medtages ikke",
+                    "de": "Nicht erfassen",
+                    "es": "No contar",
+                    "fr": "Ne pas compter",
+                    "it": "Non conteggiare",
+                    "ko": "반영 안 함",
+                    "no": "Ikke ta med",
+                    "pl": "Nie uwzględniaj",
+                    "ru": "Не учитывать",
+                    "sv": "Räkna inte"
+                  }
+                },
+                {
+                  "id": "consumption",
+                  "label": {
+                    "en": "As consumption",
+                    "nl": "Als verbruik",
+                    "da": "Som forbrug",
+                    "de": "Als Verbrauch",
+                    "es": "Como consumo",
+                    "fr": "Comme consommation",
+                    "it": "Come consumo",
+                    "ko": "사용량으로",
+                    "no": "Som forbruk",
+                    "pl": "Jako zużycie",
+                    "ru": "Как потребление",
+                    "sv": "Som förbrukning"
+                  }
+                },
+                {
+                  "id": "solar",
+                  "label": {
+                    "en": "As solar production",
+                    "nl": "Als zonne-opwek",
+                    "da": "Som solproduktion",
+                    "de": "Als Solarerzeugung",
+                    "es": "Como producción solar",
+                    "fr": "Comme production solaire",
+                    "it": "Come produzione solare",
+                    "ko": "태양광 생산량으로",
+                    "no": "Som solproduksjon",
+                    "pl": "Jako produkcja solarna",
+                    "ru": "Как солнечная генерация",
+                    "sv": "Som solproduktion"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "energyRegister",
+              "type": "dropdown",
+              "value": "e1",
+              "label": {
+                "en": "Register used for Energy",
+                "nl": "Register voor Energy",
+                "da": "Register til Energy",
+                "de": "Register für Energy",
+                "es": "Registro para Energy",
+                "fr": "Registre pour Energy",
+                "it": "Registro per Energy",
+                "ko": "Energy에 사용할 레지스터",
+                "no": "Register for Energy",
+                "pl": "Rejestr dla Energy",
+                "ru": "Регистр для Energy",
+                "sv": "Register för Energy"
+              },
+              "hint": {
+                "en": "Changing this can cause a jump in the Energy history.",
+                "nl": "Wijzigen kan een sprong in de Energy-geschiedenis geven.",
+                "da": "Ændring kan give et spring i Energy-historikken.",
+                "de": "Eine Änderung kann einen Sprung im Energieverlauf verursachen.",
+                "es": "Cambiarlo puede provocar un salto en el historial de Energy.",
+                "fr": "Le modifier peut créer un saut dans l'historique Energy.",
+                "it": "La modifica può causare un salto nello storico di Energy.",
+                "ko": "변경하면 Energy 기록에 급격한 변화가 생길 수 있습니다.",
+                "no": "Endring kan gi et hopp i Energy-historikken.",
+                "pl": "Zmiana może spowodować skok w historii Energy.",
+                "ru": "Изменение может вызвать скачок в истории Energy.",
+                "sv": "En ändring kan ge ett hopp i Energy-historiken."
+              },
+              "values": [
+                {
+                  "id": "e1",
+                  "label": {
+                    "en": "E1",
+                    "nl": "E1",
+                    "da": "E1",
+                    "de": "E1",
+                    "es": "E1",
+                    "fr": "E1",
+                    "it": "E1",
+                    "ko": "E1",
+                    "no": "E1",
+                    "pl": "E1",
+                    "ru": "E1",
+                    "sv": "E1"
+                  }
+                },
+                {
+                  "id": "e2",
+                  "label": {
+                    "en": "E2",
+                    "nl": "E2",
+                    "da": "E2",
+                    "de": "E2",
+                    "es": "E2",
+                    "fr": "E2",
+                    "it": "E2",
+                    "ko": "E2",
+                    "no": "E2",
+                    "pl": "E2",
+                    "ru": "E2",
+                    "sv": "E2"
+                  }
+                },
+                {
+                  "id": "e3",
+                  "label": {
+                    "en": "E3",
+                    "nl": "E3",
+                    "da": "E3",
+                    "de": "E3",
+                    "es": "E3",
+                    "fr": "E3",
+                    "it": "E3",
+                    "ko": "E3",
+                    "no": "E3",
+                    "pl": "E3",
+                    "ru": "E3",
+                    "sv": "E3"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
         "en": "NRG.Watch Itho WPU Wifi"
       },
       "platforms": [
@@ -6785,6 +7298,25 @@
   },
   "discovery": {
     "itho-cve-wifi": {
+      "type": "mdns-sd",
+      "mdns-sd": {
+        "name": "http",
+        "protocol": "tcp"
+      },
+      "id": "{{host}}",
+      "conditions": [
+        [
+          {
+            "field": "host",
+            "match": {
+              "type": "regex",
+              "value": "nrg-itho-[a-z0-9][a-z0-9][a-z0-9][a-z0-9].local"
+            }
+          }
+        ]
+      ]
+    },
+    "itho-kwhmeter-wifi": {
       "type": "mdns-sd",
       "mdns-sd": {
         "name": "http",

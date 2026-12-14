@@ -15,14 +15,20 @@
     "enableVirtualRemote_desc": "Use un mando virtual conectado por I2C. Déjelo desactivado para unidades que solo usan RF.",
     "virtualRemoteType": "Tipo de mando virtual",
     "virtualRemoteIndex": "Índice del mando virtual",
-    "refreshInterval": "Intervalo de actualización (segundos)"
+    "refreshInterval": "Intervalo de actualización (segundos)",
+    "kwhMeter": "Contador de kWh"
   },
   "errors": {
     "device_unreachable": "El dispositivo no es accesible. Compruebe la dirección IP y la conexión de red.",
     "api_v2_required": "El modo boost requiere la API REST v2 (firmware 3.0.0 o posterior).",
     "timer_firmware": "El temporizador requiere el firmware 3.4.0 o posterior en el módulo.",
     "timer_api_v2": "El temporizador requiere la API REST v2.",
-    "wpu_fault_unknown": "El estado de avería de la bomba de calor es desconocido. Se necesita el firmware 3.4.0 o posterior en el módulo y REST API v2."
+    "wpu_fault_unknown": "El estado de avería de la bomba de calor es desconocido. Se necesita el firmware 3.4.0 o posterior en el módulo y REST API v2.",
+    "kwh_unsupported": "Los contadores de kWh por RF requieren el firmware 3.4.0 o posterior en el módulo.",
+    "kwh_disabled": "La lectura de contadores de kWh está desactivada en el módulo, o el módulo no tiene módulo RF.",
+    "kwh_no_meters": "No hay contadores de kWh configurados en el módulo. Añádalos primero en la página 'kWh meters' del módulo.",
+    "kwh_meter_removed": "Este contador ya no está configurado en el módulo.",
+    "kwh_stale": "No hay lecturas recientes de este contador."
   },
   "wpu_faults": {
     "none": "Sin avería",

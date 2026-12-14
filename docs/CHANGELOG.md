@@ -14,15 +14,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - `setTimer()` and flow cards `cve_start_timer` / `wtw_start_timer` (firmware 3.4.0+).
 - WPU faults (firmware 3.4.0+): `getWpuFaults()`, `lib/wpu-faults.js` (60 s poll), capabilities `alarm_generic.wpu_fault` and `measure_string.wpu_fault` (added only when the module has the endpoint), triggers `wpu_fault_detected` / `wpu_faults_cleared`, condition `wpu_fault_active`, store key `wpuFaultCodes`.
+- Driver `itho-kwhmeter-wifi` and `getKwhMeters()` for RF kWh meters (firmware 3.4.0+): `meter_power.e1`–`.e3`, optional `meter_power` for Homey Energy (ADR-004).
+
+### Changed
+- Engineering documentation moved from `specs/` to `docs/`; `specs/` is now reserved for Spec Kit feature specs.
+- Removed the migrated root copies `ARCHITECTURE.md`, `API.md`, `QUICK_REFERENCE.md` and `REFACTORING_SUMMARY.md`.
 
 ### Fixed
 - Flow action, condition and autocomplete listeners were registered per device on shared cards, so the last initialised device handled all of them. They are now registered once in `driver.js` and use `args.device`.
 - `WPU_MANUAL_CONTROLS`: `ch_release` 32 → 33, `cooling_release` 33 → 34 (module wiki, "Manual control").
 - `setWpuSetting()` used firmware label ids as setting indexes. The index differs per WPU firmware table, so other settings could be written. It now resolves the index by label (`findSettingIndex()`) and writes nothing without an exact match. **Anyone who used the `wpu_set_setting` card should check the heat pump settings.**
-
-### Changed
-- Engineering documentation moved from `specs/` to `docs/`; `specs/` is now reserved for Spec Kit feature specs.
-- Removed the migrated root copies `ARCHITECTURE.md`, `API.md`, `QUICK_REFERENCE.md` and `REFACTORING_SUMMARY.md`.
 
 ### Planned
 - Full WebSocket support for real-time capability updates

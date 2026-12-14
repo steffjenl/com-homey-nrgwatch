@@ -331,6 +331,12 @@ GET /api.html?get=ithostatus[&username=<u>&password=<p>]
 
 ---
 
+### RF kWh meters (firmware 3.4.0+, RF module)
+
+`GET /api/v2/kwhmeters` returns `data.enabled`, `data.interval` (module poll interval, s), `data.timestamp` and `data.kwhmeters`, keyed by RF id (`77,FC,4D`): `id, name, e1_kwh, e2_kwh, e3_kwh, lastseen, frames, configured`. The meaning of E1–E3 is not confirmed ([ADR-004](decisions/ADR-004-kwh-meter-registers.md)). `frames: 0` means not heard since module start: the zero counters are not readings. A reading is stale when `timestamp - lastseen > 3 × interval`. Older firmware answers 404.
+
+---
+
 ### WPU manual control (4030)
 
 `POST /api/v2/wpu/manual_control` with `{ index, datatype, value, checked }`. Indexes are fixed, from the module wiki page "Itho WPU Heat pump support":

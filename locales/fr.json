@@ -15,14 +15,20 @@
     "enableVirtualRemote_desc": "Utilisez une télécommande virtuelle connectée en I2C. Laissez désactivé pour les unités RF uniquement.",
     "virtualRemoteType": "Type de télécommande virtuelle",
     "virtualRemoteIndex": "Index de la télécommande virtuelle",
-    "refreshInterval": "Intervalle de rafraîchissement (secondes)"
+    "refreshInterval": "Intervalle de rafraîchissement (secondes)",
+    "kwhMeter": "Compteur kWh"
   },
   "errors": {
     "device_unreachable": "L'appareil n'est pas joignable. Vérifiez l'adresse IP et la connexion réseau.",
     "api_v2_required": "Le mode boost nécessite l'API REST v2 (firmware 3.0.0 ou plus récent).",
     "timer_firmware": "La minuterie nécessite le firmware 3.4.0 ou plus récent sur le module.",
     "timer_api_v2": "La minuterie nécessite l’API REST v2.",
-    "wpu_fault_unknown": "L'état de défaut de la pompe à chaleur est inconnu. Il faut le micrologiciel 3.4.0 ou plus récent sur le module et l'API REST v2."
+    "wpu_fault_unknown": "L'état de défaut de la pompe à chaleur est inconnu. Il faut le micrologiciel 3.4.0 ou plus récent sur le module et l'API REST v2.",
+    "kwh_unsupported": "Les compteurs kWh RF nécessitent le firmware 3.4.0 ou plus récent sur le module.",
+    "kwh_disabled": "La lecture des compteurs kWh est désactivée sur le module, ou le module n'a pas de module RF.",
+    "kwh_no_meters": "Aucun compteur kWh n'est configuré sur le module. Ajoutez-les d'abord sur la page « kWh meters » du module.",
+    "kwh_meter_removed": "Ce compteur n'est plus configuré sur le module.",
+    "kwh_stale": "Aucun relevé récent de ce compteur."
   },
   "wpu_faults": {
     "none": "Aucun défaut",
